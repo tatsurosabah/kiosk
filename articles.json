@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:54:17.197995+00:00",
+  "updated": "2026-11-29T11:40:19.967955+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,65 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "2b210089d17d",
+      "source": "gaia",
+      "title": "永守氏を訴える…ニデック個人株主の闘い【ガイア もう一つのエピソード】",
+      "url": "https://www.youtube.com/watch?v=_0mztQNpNC8",
+      "date": "2026-11-29T11:00:16+00:00",
+      "image": "https://i4.ytimg.com/vi/_0mztQNpNC8/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼ガイアの夜明け「ニデックの誤算、十の証言」の本編はこちら（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_352032?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_episode_261113_yt__0mztQNpNC8",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_episode_261113_yt__0mztQNpNC8",
+        "2026年11月13日放送のガイアの夜明け「ニデックの誤算、十の証言 」では、ニデックの不正会計を巡る問題を、さまざまな関係者の証言をもとに検証。“カリスマ経営”の虚実と、創業者の影響力から自立し、会社を再生しようとするニデック社員たちの奮闘を追った。",
+        "その裏でもう一人、永守氏の“影響”を巡って闘う人がいた。会計不正の責任を問うため、永守氏ら経営陣を相手取り「株主代表訴訟」を起こすことを決めた個人投資家だ。なぜ彼は裁判を起こすのか？そこには株主としてのプライドと、創業者・永守重信氏に対する複雑な思いがあった。",
+        "#ニデック #永守重信 #投資 #ガイアの夜明け #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "_0mztQNpNC8"
+    },
+    {
+      "id": "ba50ea100d76",
+      "source": "cambria",
+      "title": "「日産」巨額赤字からの攻勢 「新型車」で巻き返せ！イヴァン社長の改革現場に迫る /経営危機の「あさくま」をV字回復させたテンポスHD森下篤史の飲食店再生論【経営改革】",
+      "url": "https://www.youtube.com/watch?v=FMvgF8l-T3w",
+      "date": "2026-11-29T10:00:37+00:00",
+      "image": "https://i3.ytimg.com/vi/FMvgF8l-T3w/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "※過去に公開した動画をあらためてお届けしています。",
+        "▼テレ東BIZで全編みる（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=matome_261129_kaikaku_yt_FMvgF8l-T3w",
+        "0:00 “名門復活なるか？ 日産自動車 決断と覚悟【カンブリア宮殿】（2026年11月5日）",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_351640?utm_source=youtube&utm_medium=video&utm_campaign=matome_261129_kaikaku_yt_FMvgF8l-T3w",
+        "11:08 “飲食店の救世主”驚き再生術【カンブリア宮殿】（2026年9月24日）",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_349079?utm_source=youtube&utm_medium=video&utm_campaign=matome_261129_kaikaku_yt_FMvgF8l-T3w",
+        "#日産 #自動車 #EV #SUV #エルグランド #EV #スカイライン #フェアレディZ #イヴァンエスピノーサ #テンポスHD #ステーキのあさくま #テンポスバスターズ #飲食店 #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "FMvgF8l-T3w"
+    },
+    {
+      "id": "450c5139a3d8",
+      "source": "uno",
+      "title": "なぜ結局（ものすごく困難だが）「再分配」しかないのか",
+      "url": "https://note.com/wakusei2nduno/n/na643b7a05727",
+      "date": "2026-11-29T04:02:06+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/342230663/rectangle_large_type_2_fe3928849f08fc6903796fa65d98fc45.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "今日は「再分配」について考えてみたい。今、「すばる」で連載している「第四の主体のためのノート」がアイデンティティや主体がテーマなのだけど、この連載の単行化が終わったら、次は再分配などについてきちんと考えるような仕事をしたいと僕は思っている（年単位の話なので、気が変わるかもしれないが）。"
+      ],
+      "truncated": true
+    },
     {
       "id": "87fc64b49da4",
       "source": "gaia",
@@ -8765,20 +8824,6 @@
         "USテック / トレンド / カルチャー発信サイトです。",
         "有料購読者になると、この記事の残りの部分や、",
         "そのほかの購読者限定コンテンツにアクセスできます。"
-      ],
-      "truncated": true
-    },
-    {
-      "id": "af4c779f8e52",
-      "source": "uno",
-      "title": "都市の「緑」の問題と公共空間としての「寺社」の再定義",
-      "url": "https://note.com/wakusei2nduno/n/nb66a23fe3f57",
-      "date": "2026-08-12T02:39:55+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/302717017/rectangle_large_type_2_0fc1860a05876029c86142c61ed7fdf9.png?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "今日は、先週の京都視察で考えたことの続きだ。"
       ],
       "truncated": true
     },
