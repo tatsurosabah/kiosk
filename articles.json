@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:12:11.903460+00:00",
+  "updated": "2026-11-30T03:14:17.790654+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,46 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "164ba9ba9dab",
+      "source": "crossdig",
+      "title": "【ジェンスン・フアン】AIブームは「まだ成長過程」／中国は「敵ではない」／トランプ氏を「短縮ダイヤルに」／「娘を後継にするつもりない」／巨大テックの自主規制を支持／米国チップでも「AI主権」は成立する",
+      "url": "https://www.youtube.com/watch?v=R9Km9GKcd80",
+      "date": "2026-11-29T23:00:09+00:00",
+      "image": "https://i3.ytimg.com/vi/R9Km9GKcd80/hqdefault.jpg",
+      "author": "TBS CROSS DIG with Bloomberg",
+      "subtitle": "",
+      "body": [
+        "https://youtube.com/@tbs_bloomberg",
+        "👆チャンネル登録・高評価をよろしくお願いします",
+        "（※本取材はスキャンダルが発覚前に行われました）",
+        "AI業界、そして世界を揺るがせたNVIDIAジェンスン・フアン氏のスキャンダル。AIバブルは崩壊するのか？後継者は？トランプ大統領との関係は？中国市場は？渦中のフアン氏が、ブルームバーグの独占取材でその問いに答えました。",
+        "（ブルームバーグ2026年 11月12日 配信）",
+        "▼TBS CROSS DIG with Bloomberg",
+        "https://newsdig.tbs.co.jp/list/withbloomberg",
+        "▼公式Xアカウント",
+        "https://x.com/tbs_bloomberg",
+        "#tbs #crossdig #nvidia #jensenhuang"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "R9Km9GKcd80"
+    },
+    {
+      "id": "0c39ef047258",
+      "source": "kazobara",
+      "title": "夕日を見ているだけで、なぜ落ち着かないのか。──本　若林正恭×國分功一郎『帳の向こう』がチクチクしたのでご紹介",
+      "url": "https://note.com/kazobara/n/n9b2d46a16552",
+      "date": "2026-11-29T22:00:00+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/342245858/rectangle_large_type_2_d2712c7dad0e325b81188acfffb48739.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "表参道の歩道橋で、ひとり、15分も夕日を見ていたら。",
+        "「なんか悩んでるの？」と言われそうだと、オードリーの若林正恭さんが言うんです。"
+      ],
+      "truncated": true
+    },
     {
       "id": "2b210089d17d",
       "source": "gaia",
@@ -633,7 +673,7 @@
     {
       "id": "71a424b4a5a4",
       "source": "crossdig",
-      "title": "【巨額投資のウラに“破格の税優遇”】地元住民の雇用義務なし／投資家にリスク転嫁も／州の政治家が“後押し”？／「マンハッタン級」データセンターで繁栄？それとも廃墟化？",
+      "title": "【Meta巨額投資のウラに“破格の税優遇”】地元住民の雇用義務なし／投資家にリスク転嫁も／州の政治家が“後押し”？／「マンハッタン級」データセンターで繁栄？それとも廃墟化？",
       "url": "https://www.youtube.com/watch?v=r2EPHVsVWz0",
       "date": "2026-11-21T23:00:16+00:00",
       "image": "https://i3.ytimg.com/vi/r2EPHVsVWz0/hqdefault.jpg",
@@ -6956,20 +6996,6 @@
       "truncated": false,
       "kind": "video",
       "video": "PApW7doGEm8"
-    },
-    {
-      "id": "ae66c993a001",
-      "source": "kazobara",
-      "title": "なぜ「1円も使わない再建」は美術館を黒字化できたのか——西野亮廣の4ヶ月間から読み解く全社会人応用できる構造+最新AIで加速化させる上級編",
-      "url": "https://note.com/kazobara/n/n6789fd855f48",
-      "date": "2026-09-05T01:46:06+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/310428956/rectangle_large_type_2_61831674279fc3933935cbee3e4b075e.png?width=800",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "キングコング西野亮廣氏が公開した「美術館の赤字を潰すまでの4ヶ月の記録」は、一見すると事業再生のサクセスストーリーだ。だが中身を分解していくと、これは特殊な才能の物語ではなく、誰でも再現可能な意思決定の型の物語であることが見えてくる。"
-      ],
-      "truncated": true
     },
     {
       "id": "b6b1a904fbc5",
