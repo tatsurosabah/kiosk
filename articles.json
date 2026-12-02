@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:39:40.407898+00:00",
+  "updated": "2026-12-02T17:18:30.145709+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,21 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "23d11cd96780",
+      "source": "uno",
+      "title": "「自己啓発」と「半身」、そして「ちいかわ化する社会」の問題を整理する",
+      "url": "https://note.com/wakusei2nduno/n/n50db5b40bc84",
+      "date": "2026-12-02T08:34:11+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/343704232/rectangle_large_type_2_a2c9819568875f936c6264ca24315ad2.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "昨晩完結して15分後に、成馬零一さん、明日菜子さんとNHKのテレビドラマ『会社員』についての座談会を収録した。詳細は動画を見てほしいのだけど、今日はその中で飛び出したある議論についてもう少し考えてみたい。",
+        "それは少し前にあった、いわゆる「令和人文主義」についての論争だ。僕はこうした若い人たちのビジネスパーソンを対象にした啓蒙運動のようなものに甘すぎる、とよく怒られるのだけど、この論争はそういう話ともまたちょっと違った話で、小峰ひずみさんによる令和人文主義「批判」だ。"
+      ],
+      "truncated": true
+    },
     {
       "id": "1b701ce781d6",
       "source": "uno",
@@ -882,7 +897,7 @@
         "▼「テレ東BIZ」会員登録はこちら▼",
         "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261119_yt_jNU0JqJ0KyU",
         "いま絶好調のLCC（格安航空）がある。その名は「ZIPAIR Tokyo（ジップエア トーキョー）」産声を上げたのはコロナ禍の2020年。記念すべき初便の乗客は、まさかの「2人」だった。しかし、そこから快進撃が始まる。人気の秘密はLCCならではの圧倒的な安さ。なのに従来のLCCのイメージを覆す快適さだ。機内では高速Wi-Fiが無料で使い放題、高騰が続く燃油サーチャージはなんとゼロ。足を伸ばして眠れるフルフラットシートまで完備している。異例なのはサービスだけではない。CA（客室乗務員）がマーケティングや広報業務までこなすマルチタスクなど、驚きの働き方も…。この型破りな航空ベンチャーを仕掛けたのは、なんと日本航空JALだった。知られざる、空の快進撃に迫る！",
-        "#ジップエア #JAL #LCC #ZIPAIRTokyo #航空会社 #空港 #ボーイング787 #金原ひとみ #ヒャダイン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
+        "#ジップエア #JAL #LCC #ZIPAIRTokyo #航空会社 #スターリンク #空港 #ボーイング787 #金原ひとみ #ヒャダイン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
       ],
       "truncated": false,
       "kind": "video",
@@ -8552,20 +8567,6 @@
       "truncated": false,
       "kind": "video",
       "video": "mLDTMDaUELQ"
-    },
-    {
-      "id": "d870da5b55c5",
-      "source": "uno",
-      "title": "『ちいかわ』と「格差」の問題",
-      "url": "https://note.com/wakusei2nduno/n/n1bce03eee72d",
-      "date": "2026-08-17T04:02:41+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/304320931/rectangle_large_type_2_7ba572b01a723a901a300204c9ce6bd2.jpeg?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "先週、映画が話題の『ちいかわ』についての座談会動画を公開した。反響が思いの外大きく、ここに簡単にその座談会を通して考えたことを記しておこう。"
-      ],
-      "truncated": true
     },
     {
       "id": "6881e3d16c68",
