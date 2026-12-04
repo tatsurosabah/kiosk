@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:58:11.133914+00:00",
+  "updated": "2026-12-04T21:25:03.555489+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,57 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "aa999f14c12b",
+      "source": "gaia",
+      "title": "ガイアの夜明け【“第三の給与”社食がアツイ】予告",
+      "url": "https://www.youtube.com/watch?v=BDWAN5pS6Io",
+      "date": "2026-12-04T14:53:29+00:00",
+      "image": "https://i3.ytimg.com/vi/BDWAN5pS6Io/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "【12月11日(金)夜10時放送】",
+        "社食事業大手が挑む新戦略と、中小企業をターゲットにした新興勢力を取材。社員の胃袋を掴む、熱い闘いを追う。",
+        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
+        "【案内人】長谷川博己",
+        "【ナレーター】田中哲司",
+        "「ガイアの夜明け」最新回や過去の放送、TV番組未公開が見放題！",
+        "■テレ東BIZ",
+        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
+        "■番組HP",
+        "https://www.tv-tokyo.co.jp/gaia/",
+        "#ガイアの夜明け"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "BDWAN5pS6Io"
+    },
+    {
+      "id": "dc301b70e2e5",
+      "source": "cambria",
+      "title": "尖った店を集め、国内外から客が殺到！渋谷パルコが掲げる「グローバルニッチ戦略」その舞台裏に迫る【カンブリア宮殿】",
+      "url": "https://www.youtube.com/watch?v=75q_A-M2-rc",
+      "date": "2026-12-04T11:00:13+00:00",
+      "image": "https://i4.ytimg.com/vi/75q_A-M2-rc/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴（37分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_353312?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261204_yt_75q_A-M2-rc",
+        "▼ニッチを集めて尖りまくる！パルコ流…にぎわいを作る極意とは？未放送のスタジオトークをイッキ見！【カンブリア宮殿／スタジオ完全版】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_353578?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261204_yt_75q_A-M2-rc",
+        "▼売り上げ好調の理由とは？パルコ流の店づくり！ 90年代から業績低迷のワケ～パルコ 川瀬賢二社長～【カンブリア宮殿／未公開インタビュー】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_353579?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261204_yt_75q_A-M2-rc",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261204_yt_75q_A-M2-rc",
+        "全国に商業施設を展開するパルコが好調だ。1990年代以降は低迷が続いてきたが、近年急速に業績を伸ばし、2026年2月期には売上高が過去最高となった。パルコを象徴する渋谷パルコが掲げるのは「グローバルニッチ戦略」。ニッチで尖った店を集め、国内外から客が殺到している。さらに、地方の店舗も独自の手法で客を呼び込む。パルコを率いるのが社長の川瀬賢二。創業者の言葉「解体を主張する」を実践することで、「にぎわい」を作ろうとする戦略に迫る。",
+        "#パルコ #渋谷 #商業施設 #ジョジョの奇妙な冒険 #GANNI #ブロックヘッドモーターストーキョー #金原ひとみ #ヒャダイン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "75q_A-M2-rc"
+    },
     {
       "id": "da08708da105",
       "source": "cambria",
