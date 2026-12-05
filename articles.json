@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:25:03.555489+00:00",
+  "updated": "2026-12-05T03:27:52.891826+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,62 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "51087e0a16cb",
+      "source": "kazobara",
+      "title": "完璧なプロンプトは、もう目指さなくていい。AIに「足りない前提」を質問してもらおう",
+      "url": "https://note.com/kazobara/n/n2fc6ce389c2d",
+      "date": "2026-12-05T03:05:13+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/329222632/rectangle_large_type_2_edafb85659408b569639a93686d2c8a3.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "「AIに何をどう指示すればいいのか、わからない」",
+        "生成AIを使い始めると、ここで止まってしまう人がいます。目的、背景、条件、出力形式。ちゃんと書いたほうがいいのはわかる。でも、それを全部整理できるなら、そもそもこんなに困っていない。"
+      ],
+      "truncated": true
+    },
+    {
+      "id": "7b54bf7c9c5a",
+      "source": "joho",
+      "title": "【絶望】アンソロピック、まもなくノーベル賞を超えます（リーマン予想／数学／Claude／OpenAI／アルポゲ／ナビエ–ストークス方程式／囲碁／解説：後藤直義、森川潤）",
+      "url": "https://www.youtube.com/watch?v=_V7IBEOE8OU",
+      "date": "2026-12-05T03:00:33+00:00",
+      "image": "https://i4.ytimg.com/vi/_V7IBEOE8OU/hqdefault.jpg",
+      "author": "NewsPicks /ニューズピックス",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴はこちらから",
+        "https://npx.me/s/9jZVjVPV",
+        "▼10日間無料トライアル実施中",
+        "https://s.npx.me/ySXyEJt8",
+        "-------------------------------------------------------------",
+        "人間の「知の頂点」が、ついにAIに制圧されました。167年間、天才たちを退けてきた数学の超難問「リーマン予想」を、アンソロピックの数学者が未公開のClaudeを使ってわずか6週間で解決。証明は論文ではなく1700万行のコードで公表され、本人は「Claudeが私をはるかに追い抜いていった」と書き残しました。フィールズ賞学者まで続々とAIラボに吸い込まれ、「制圧」は数学の外へも広がり始めています。AIに完敗した後、人間はどうなるのか…??囲碁界の先例とともに考えます。",
+        "👇️2人への質問、お便り、メッセージは…👇️",
+        "joho_newspicks@uzabase.com",
+        "公式Xはじめました。フォローお願いします！",
+        "https://x.com/shukanjoho_SNS",
+        "▼目次",
+        "00:00 オープニング",
+        "06:23 人類の知の頂点「リーマン予想」",
+        "10:45 「Claudeが私を追い抜いていった」",
+        "15:06 殺害予告まで、異端すぎる天才",
+        "18:00 天才たちがブラックホールに吸い込まれている",
+        "▶フル版では…",
+        "👉️次は、数学の外だ",
+        "👉️AIに完敗した天才の「その後」",
+        "👉️「10代の王者」が消えた意味",
+        "…などなど",
+        "▼出演",
+        "後藤直義（NewsPicks 編集委員／NY支局）",
+        "https://bit.ly/3CW2TOT",
+        "森川潤（NewsPicks NY支局長）",
+        "https://bit.ly/3X4Z5ln"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "_V7IBEOE8OU"
+    },
     {
       "id": "aa999f14c12b",
       "source": "gaia",
@@ -6792,21 +6848,6 @@
       "truncated": false,
       "kind": "video",
       "video": "oK1T-uH0YkM"
-    },
-    {
-      "id": "cf8149b83841",
-      "source": "kazobara",
-      "title": "「出力＝入力ｘ価値基準」──修正主義時代の新しい自分を見つける方程式-515号-",
-      "url": "https://note.com/kazobara/n/ne448caeeff42",
-      "date": "2026-09-10T22:00:00+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/309614789/rectangle_large_type_2_a50a13d264e6af9778a79948c984fa68.png?width=800",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "（2021年09月11日の解説動画を記事化しました）",
-        "──────"
-      ],
-      "truncated": true
     },
     {
       "id": "de6a737af194",
