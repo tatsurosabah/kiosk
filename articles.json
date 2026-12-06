@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:04:26.947475+00:00",
+  "updated": "2026-12-06T17:43:41.351965+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,44 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "03ec521dcaaf",
+      "source": "rikei",
+      "title": "年率23%超のリターン！？論文が明かした「日米市場のズレ」を突く投資戦略【テレ東BIZ大賞2026ノミネート作品】",
+      "url": "https://www.youtube.com/watch?v=nZIS2FerbgQ",
+      "date": "2026-12-06T10:00:07+00:00",
+      "image": "https://i3.ytimg.com/vi/nZIS2FerbgQ/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "米株23時間取引幕開けの12月7日（月）に終日生配信「テレ東BIZライブ祭」開催！証券会社から生中継＆トレード実況も！全ライブ配信を無料開放！",
+        "https://txbiz.tv-tokyo.co.jp/live?utm_source=youtube&utm_medium=video&utm_campaign=261207_amekabu_yt_nZIS2FerbgQ",
+        "2026年お客様から反響をいただいた投資・マーケット関連の動画を「テレ東BIZ大賞ノミネート」として、あらためてお届けします。",
+        "▼番組のフル視聴（28分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/rikei/vod/post_338246?utm_source=youtube&utm_medium=video&utm_campaign=cp2627_rikei_260405_yt_nZIS2FerbgQ",
+        "▼テレ東BIZ大賞 投票はこちらから▼",
+        "https://forms.gle/Jf5d9S5AjCHppVmE6",
+        "＝＝＝＝＝＝＝＝＝",
+        "【著書 発売中】『日本のすごい先端科学技術』橋本幸治（かんき出版）",
+        "https://amzn.asia/d/ajdjZpM",
+        "＝＝＝＝＝＝＝＝＝",
+        "興味深いサイエンスニュースを伝える「理系通信」、今回のテーマは「投資戦略」です。",
+        "大阪公立大学の中川慧教授らの研究グループは、日本とアメリカの\"時差\"を利用した新たな投資戦略を開発したと発表しました。前日までのニューヨーク市場の終値情報から、当日の東京市場の値動きを高精度に予測することに成功し、シミュレーションでは年率23％のリターンを示したといいます。",
+        "この研究の興味深い点は、金融の専門家が長年の経験から持っている「人間の直観」を数理モデルの中に組み込んだことで、高い予測精度を実現している点にあります。",
+        "さらに注目すべきなのは、「この手法は自分でも使えるのか？」という点です。実は現在は、論文のPDFを生成AIに読み込ませるだけで、その内容をプログラムとして再現できてしまう時代になっています。今回の動画では、AnthropicのコーディングAI「Claude Code」を使って実際に論文の内容を再現し、日々の売買判断に応用できる形まで実装してみました。",
+        "本動画では、この投資戦略の仕組みだけでなく、「どこまで個人投資家が活用できるのか？」という観点からも詳しく解説していきます。",
+        "※引用元",
+        "●論文：人工知能学会第二種研究会(2026)",
+        "中川 慧, 竹本 悠城, 久保 健治, 加藤 真大",
+        "部分空間正則化付き主成分分析を用いた日米業種リードラグ投資戦略",
+        "https://doi.org/10.11517/jsaisigtwo.2026.FIN-036_76",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=cp2627_rikei_260405_yt_nZIS2FerbgQ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "nZIS2FerbgQ"
+    },
     {
       "id": "fb49fc85363e",
       "source": "crossdig",
