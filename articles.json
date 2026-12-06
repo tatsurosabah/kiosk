@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:50:48.440374+00:00",
+  "updated": "2026-12-06T03:04:26.947475+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,30 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "fb49fc85363e",
+      "source": "crossdig",
+      "title": "【止まらぬオーストラリア移住】住宅バブル崩壊が引き金に／給料は豪が「30～40%高い」／ただ世界の億万長者には大人気／「理想の国」ニュージーランドの現実",
+      "url": "https://www.youtube.com/watch?v=5lT1NijeNpA",
+      "date": "2026-12-05T23:00:21+00:00",
+      "image": "https://i2.ytimg.com/vi/5lT1NijeNpA/hqdefault.jpg",
+      "author": "TBS CROSS DIG with Bloomberg",
+      "subtitle": "",
+      "body": [
+        "https://youtube.com/@tbs_bloomberg",
+        "👆チャンネル登録・高評価をよろしくお願いします",
+        "ニュージーランドからの「国外脱出」をはかる人が後をたちません。元首相のアーダーン氏を含め、その多くがオーストラリアへ移住しています。一体その理由とは？",
+        "（ブルームバーグ 2026年11月5日 配信）",
+        "▼TBS CROSS DIG with Bloomberg",
+        "https://newsdig.tbs.co.jp/list/withbloomberg",
+        "▼公式Xアカウント",
+        "https://x.com/tbs_bloomberg",
+        "#tbs #crossdig #newzealand"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "5lT1NijeNpA"
+    },
     {
       "id": "35641234053f",
       "source": "gaia",
