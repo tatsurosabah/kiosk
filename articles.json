@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:07:10.568854+00:00",
+  "updated": "2026-12-07T22:38:17.032544+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,58 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "92ce3d522ca3",
+      "source": "kazobara",
+      "title": "「恋に落ちる36の質問」を解説、ドキドキしてますか？-540号-",
+      "url": "https://note.com/kazobara/n/n04e8ca862ff7",
+      "date": "2026-12-07T22:00:00+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/343769178/rectangle_large_type_2_5fdf5a54c22c7a4585bbb97dcdeee73f.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "（2022年5月14日の解説動画を記事化しました）",
+        "今日は「恋に落ちる36の質問」という話をしていきたいと思います。5月も半ばになって統計的に言うと、実はこの時期ってカップルがディズニーランドに初めて行くのが多いんですよね。"
+      ],
+      "truncated": true
+    },
+    {
+      "id": "5b55913335ae",
+      "source": "uno",
+      "title": "『会社員』と「テレビ的なもの」の問題",
+      "url": "https://note.com/wakusei2nduno/n/na687abd9ac1c",
+      "date": "2026-12-07T12:56:44+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/346234179/rectangle_large_type_2_6737f80d53d2d54e17ed56e4ab490489.jpg?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "さて、テレビドラマ『会社員』（そのもの）についても、考えたことをまとめておきたい。先日公開した座談会では、成馬零一さんがこの作品の人物描写について、このようなことを述べていた。"
+      ],
+      "truncated": true
+    },
+    {
+      "id": "c4cc5bc5c330",
+      "source": "gaia",
+      "title": "“店に火をつける！“カスハラ被害で閉店したラーメン店 義務化された「カスハラ対策」で企業は従業員をどう守るのか【ガイアの夜明け】",
+      "url": "https://www.youtube.com/watch?v=sgkRk-f5fTE",
+      "date": "2026-12-07T11:00:05+00:00",
+      "image": "https://i4.ytimg.com/vi/sgkRk-f5fTE/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴（43分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_353313?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_261204_yt_sgkRk-f5fTE",
+        "▼本編では伝えきれなかったエピソード「企業に秘訣を伝授！カスハラ対策の義務化に挑む」▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_353736?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_261204_yt_sgkRk-f5fTE",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_261204_yt_sgkRk-f5fTE",
+        "2026年10月1日の法改正で、すべての企業を対象に対策が義務化された「カスハラ」。客や取引先などからの理不尽な要求や、社会通念上許容される範囲を超えた暴言・迷惑行為といったカスタマーハラスメントから、企業は従業員をどう守り抜けばいいのか。特にカスハラが多いといわれる業界の1つが、飲酒後の客などを密室で接客するタクシー業界。ドライバーの4割以上がカスハラ被害を経験している。従業員の離職につながることも多いカスハラをどう防げばいいのか。今回のカスハラ対策義務化を受け独自の対策マニュアルの作成に乗り出した、都内のタクシー会社に密着した。一方、他業種と比べて、カスハラ被害が多いといわれるコールセンター業界でありながら、カスハラによる離職者がほとんどいないという企業があった。その秘訣は、“顧客をカスハラにさせない”ことにあると言う。対策義務化をビジネスチャンスと捉えて、長年培ってきたノウハウを他企業に販売しようと動き出していた。これまで“お客様は神様”としてきた日本のおもてなし文化が崩壊しつつある今、企業、そして従業員たちは、どのようにカスハラと向き合うべきか？カスハラにもがき苦しみ、答えを見つけようとする人々の姿を追った。",
+        "#ガイアの夜明け #カスハラ #対策 #ダイヤルサービス #対策 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "sgkRk-f5fTE"
+    },
     {
       "id": "6e0e64048c95",
       "source": "kazobara",
@@ -6627,23 +6679,6 @@
       "truncated": true
     },
     {
-      "id": "a4d878edd6dc",
-      "source": "kazobara",
-      "title": "GPT6時代に大事なのは「びびらず、ゆだねること」",
-      "url": "https://note.com/kazobara/n/n5f9e6ba72cbf",
-      "date": "2026-09-13T23:56:39+00:00",
-      "image": "",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "GPT-6がAIが難解な数学を美麗な数式で説いたり、思考力でAIに人は勝てなくなった時代は、【月3000円位でいつでも賢者をよびだせる】時代になったのに「使い方がわからない」といって動かない人がいるというのは、もったいないことだ。",
-        "そんな使い方として　深津さんが２つのいいプロンプトをあげていた",
-        "１．自分より賢いAIに、目的も解法も考え直してもらう",
-        "https://x.com/fladdict/status/2098634834893754741"
-      ],
-      "truncated": true
-    },
-    {
       "id": "8cbfade09a93",
       "source": "slowtimes",
       "title": "#27 最後に残ったマスカルチャー、スポーツ : 前編",
@@ -8650,21 +8685,6 @@
       "truncated": false,
       "kind": "video",
       "video": "f2A1Z7j0cpQ"
-    },
-    {
-      "id": "5bdf37d6930f",
-      "source": "uno",
-      "title": "〈制作〉と〈公共性〉と二人の作家",
-      "url": "https://note.com/wakusei2nduno/n/n27b80a89e0f5",
-      "date": "2026-08-21T07:32:07+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/305600247/rectangle_large_type_2_e9d769e25f8c059205993b0a5195a677.png?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "今日は、2020年代に入ってから僕が考えてきたことーー『遅いインターネット』から『庭の話』へ、そして『第四の主体のためのノート』へーーに大きな影響を与えた二人の作家について、簡単に触れたい。",
-        "【期間限定無料公開】『遅いインターネット』序章／第１章｜宇野常寛 | 遅いインターネット期間限定で『遅いインターネット』（幻冬舎）の序章と第1章を無料公開します。 世界中が「速いインターネット」に侵食されつつあslowinternet.jp"
-      ],
-      "truncated": true
     },
     {
       "id": "95086bdbad2c",
