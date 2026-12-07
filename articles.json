@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:43:41.351965+00:00",
+  "updated": "2026-12-07T03:07:10.568854+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,21 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "6e0e64048c95",
+      "source": "kazobara",
+      "title": "AIで変わる「会社の偉い人」──Blockの組織改革を、コテンラジオ社会進化4層で読む",
+      "url": "https://note.com/kazobara/n/n81bb6d04416f",
+      "date": "2026-12-07T03:05:31+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/345977003/rectangle_large_type_2_e98a8dcc4a57ea17e5b8ed700dc70cb9.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "会社の「偉い人」は、これからどう変わるのでしょうか。",
+        "部下がたくさんいる人。会議に呼ばれる人。社内事情をよく知っていて、その人を通さないと物事が進まない人。"
+      ],
+      "truncated": true
+    },
     {
       "id": "03ec521dcaaf",
       "source": "rikei",
@@ -6760,21 +6775,6 @@
       "truncated": false,
       "kind": "video",
       "video": "PG728VMhJ00"
-    },
-    {
-      "id": "4c3758724331",
-      "source": "kazobara",
-      "title": "AIスタートアップが年商100億円を軽々超える理由——「インテリジェンス」と「ジャッジメント」を正しく理解する",
-      "url": "https://note.com/kazobara/n/n8522dcc1494c",
-      "date": "2026-09-13T02:07:55+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/313166326/rectangle_large_type_2_8a279569bc8688305defaab999ea5f3e.png?width=800",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "AIスタートアップやAI事業が、年間売上100億円を軽々と超える急成長期に入っている。この現象を理解する上で「インテリジェンス」と「ジャッジメント」という概念は避けて通れない基礎になっているが、日本ではやや単純化されて伝わっている印象がある。今回はその補足をしたい。",
-        "発火点はセコイアのブログ"
-      ],
-      "truncated": true
     },
     {
       "id": "0847d8cb3ba1",
