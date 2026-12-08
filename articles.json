@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:38:17.032544+00:00",
+  "updated": "2026-12-08T14:02:18.257347+00:00",
   "sources": [
     {
       "id": "uno",
@@ -114,6 +114,20 @@
   "generated_by": "fetch.py",
   "articles": [
     {
+      "id": "961e62edc35d",
+      "source": "uno",
+      "title": "「1対N」から「1対1」（共同幻想から対幻想）へ、「N」から「2」「0.5」へ、あるいは「0」へ",
+      "url": "https://note.com/wakusei2nduno/n/n624ba60e7652",
+      "date": "2026-12-08T03:59:38+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/346477869/rectangle_large_type_2_cbf263ac677df20cf96329c9bffa7ef4.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "かなり前の話になるのだけれど、ふと思い出したので書き留めておきたい。8月の宇野書店の1周年記念イベントのときに、酒井信さんと三宅香帆さんと僕の3人で、「村上春樹と対幻想」というテーマで話した。"
+      ],
+      "truncated": true
+    },
+    {
       "id": "92ce3d522ca3",
       "source": "kazobara",
       "title": "「恋に落ちる36の質問」を解説、ドキドキしてますか？-540号-",
@@ -190,8 +204,6 @@
       "author": "テレ東BIZ ダイジェスト",
       "subtitle": "",
       "body": [
-        "米株23時間取引幕開けの12月7日（月）に終日生配信「テレ東BIZライブ祭」開催！証券会社から生中継＆トレード実況も！全ライブ配信を無料開放！",
-        "https://txbiz.tv-tokyo.co.jp/live?utm_source=youtube&utm_medium=video&utm_campaign=261207_amekabu_yt_nZIS2FerbgQ",
         "2026年お客様から反響をいただいた投資・マーケット関連の動画を「テレ東BIZ大賞ノミネート」として、あらためてお届けします。",
         "▼番組のフル視聴（28分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
         "https://txbiz.tv-tokyo.co.jp/rikei/vod/post_338246?utm_source=youtube&utm_medium=video&utm_campaign=cp2627_rikei_260405_yt_nZIS2FerbgQ",
@@ -252,8 +264,6 @@
       "author": "テレ東BIZ ダイジェスト",
       "subtitle": "",
       "body": [
-        "米株23時間取引幕開けの12月7日（月）に終日生配信「テレ東BIZライブ祭」開催！証券会社から生中継＆トレード実況も！全ライブ配信を無料開放！",
-        "https://txbiz.tv-tokyo.co.jp/live?utm_source=youtube&utm_medium=video&utm_campaign=261207_amekabu_yt_lucUfYEF9dE",
         "2026年お客様から反響をいただいた投資・マーケット関連の動画を「テレ東BIZ大賞ノミネート」として、あらためてお届けします。",
         "▼番組のフル視聴（43分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
         "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_347232?utm_source=youtube&utm_medium=video&utm_campaign=cp2627_freegaia_260828_yt_lucUfYEF9dE",
@@ -8289,20 +8299,6 @@
       "truncated": false,
       "kind": "video",
       "video": "wZ53uTsLqfs"
-    },
-    {
-      "id": "3c30ee7fef28",
-      "source": "uno",
-      "title": "『ちいかわ』的幸福と「身分制高齢社会」",
-      "url": "https://note.com/wakusei2nduno/n/n635bf54e102f",
-      "date": "2026-08-24T01:00:36+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/306464741/rectangle_large_type_2_a2044933cadad5ced1732a4dcfd58496.jpeg?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "先週末、箕輪厚介さんと『ちいかわ』について語った対談動画をアップしたところ、今回も予想外に反響が大きかった。『ちいかわ』については、別の面子とも話した動画があるので、そちらも観ておいてほしいのだけれど、今日はその続き、というか、もう少し踏み込んだことを書いておきたい。"
-      ],
-      "truncated": true
     },
     {
       "id": "1e0cd06a590e",
