@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:02:18.257347+00:00",
+  "updated": "2026-12-09T06:36:39.165742+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,21 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "14efc79c6e5d",
+      "source": "kazobara",
+      "title": "自分の人生、連載しすぎてない？ - 魚豊さん「反連載仮説」がよかったので、興奮して投稿",
+      "url": "https://note.com/kazobara/n/n206144df4032",
+      "date": "2026-12-09T01:59:57+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/346913387/rectangle_large_type_2_34de28e05924a601ca03ad9d4c70ade5.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "プロセスに価値が生まれる。だから、つくっている途中を見せよう。",
+        "尾原は『プロセスエコノミー――あなたの物語が価値になる』で、そんな時代の変化を、けんすうのワーディングに、西野亮廣さんら先陣の経験を言語化してお伝えしてきました。"
+      ],
+      "truncated": true
+    },
     {
       "id": "961e62edc35d",
       "source": "uno",
@@ -6605,21 +6620,6 @@
       "truncated": false,
       "kind": "video",
       "video": "D_CwD3mSBI8"
-    },
-    {
-      "id": "1b8018e9dd6b",
-      "source": "kazobara",
-      "title": "論破とコントラバーシャルの違い：バズる言葉の作り方-516号-",
-      "url": "https://note.com/kazobara/n/n63502a3ece3b",
-      "date": "2026-09-14T22:00:00+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/312069927/rectangle_large_type_2_87a9fca1e05aa7df50dba797bb670c34.png?width=800",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "（2021年10月21日の動画解説を記事化しました）",
-        "はい。こんにちは。本日は『論破と、コントラバーシャル（議論を引き起こす）の違いと大事さ』っていう話をしていきたいと思います。"
-      ],
-      "truncated": true
     },
     {
       "id": "abf406d51b95",
