@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:57:15.058600+00:00",
+  "updated": "2026-12-10T17:52:37.320145+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,106 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "a5a2080afc02",
+      "source": "cambria",
+      "title": "カンブリア宮殿【アロンアルファだけじゃない！　生活を支える大手化学メーカー】予告",
+      "url": "https://www.youtube.com/watch?v=FYw17v7oLkk",
+      "date": "2026-12-10T14:54:29+00:00",
+      "image": "https://i3.ytimg.com/vi/FYw17v7oLkk/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "【12月17日(木)夜11時6分放送】",
+        "常に、時代の変化を先取りしながら、いち早く製品を開発し市場を席巻してきた。「アロンアルフア」だけではない、知られざる化学メーカーの全貌に迫る。",
+        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
+        "【ゲスト】東亞合成　会長　髙村美己志",
+        "【ＭＣ】金原ひとみ　ヒャダイン",
+        "「カンブリア宮殿」最新回や過去の放送、TV番組未公開が見放題！",
+        "■テレ東BIZ",
+        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
+        "■番組HP",
+        "https://www.tv-tokyo.co.jp/cambria/",
+        "#カンブリア宮殿 #金原ひとみ #ヒャダイン #東亞合成 #アロンアルフア"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "FYw17v7oLkk"
+    },
+    {
+      "id": "6b69bd4bcbfd",
+      "source": "ochiai",
+      "title": "【AI規制に望みナシ】世界注目の哲学者マルクス・ガブリエル「失敗は痛快」イーロン・マスク大金介入の中間選挙、「米中競争の行方は2年以内…」ソフトウェア産業崩壊後の日本にチャンス？政治と教育【落合陽一】",
+      "url": "https://www.youtube.com/watch?v=pAt0q84EuZs",
+      "date": "2026-12-10T11:00:15+00:00",
+      "image": "https://i1.ytimg.com/vi/pAt0q84EuZs/hqdefault.jpg",
+      "author": "NewsPicks /ニューズピックス",
+      "subtitle": "",
+      "body": [
+        "番組のフル視聴（79分）はこちらから",
+        "https://npx.me/s/W5PutPfX",
+        "10日間無料トライアル実施中",
+        "https://s.npx.me/ySXyEJt8",
+        "【DJ落合陽一と年越しカウントダウンLIVE 2027開催決定！】",
+        "▼お申し込み・詳細はこちら",
+        "https://forms.gle/LRfSp2MGTFgY9viQ6",
+        "_____",
+        "「データセンター経済は崩壊するでしょう。データセンターに未来はありません」",
+        "そう断言するのは「哲学界のロックスター」と呼ばれ、世界の思想界で注目を集める哲学者、マルクス・ガブリエル氏。2009年に当時ドイツ最年少の29歳でボン大学の哲学正教授に就任し、著書『なぜ世界は存在しないのか』が世界的なベストセラーとなった人物だ。",
+        "新著『AIと倫理的知能 共進化する未来』では、AIを外から縛るのではなく、AIの内側から倫理的知能を構築する道を説いた。",
+        "ソフトウェア産業崩壊後の日本の立ち位置とは？「暗黒啓蒙」と「テックライト」は世界に何をもたらしたのか？",
+        "ゲスト：マルクス・ガブリエル（哲学者）",
+        "《目次》",
+        "04:30 米中AI競争の行方",
+        "07:45 ソフトウェア産業崩壊後の日本",
+        "12:05 中間選挙の失敗",
+        "17:06 人類最大の問題は…",
+        "#AI #落合陽一 #マルクスガブリエル #イーロンマスク #哲学 #WEEKLYOCHIAI #NewsPicks"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "pAt0q84EuZs"
+    },
+    {
+      "id": "fddbbe23fcb7",
+      "source": "cambria",
+      "title": "スターリンク導入！ジップエアがLCCの常識を変えられた秘密【カンブリア宮殿】",
+      "url": "https://www.youtube.com/watch?v=WMYSMvlelE0",
+      "date": "2026-12-10T09:00:16+00:00",
+      "image": "https://i4.ytimg.com/vi/WMYSMvlelE0/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴（37分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_352492?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_3min_261119_yt_WMYSMvlelE0",
+        "▼乗客わずか２人から世界へ！ジップエアはなぜ急成長できたのか？LCCの常識を覆す独自戦略と新たな挑戦･･･未放送のスタジオトークをイッキ見！【カンブリア宮殿／スタジオ完全版】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_352663?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_3min_261119_yt_WMYSMvlelE0",
+        "▼LCCの常識を覆す！“お荷物子会社”からの逆転劇と勝利のビジョン～ジップエア トーキョー 深田康裕社長～【カンブリア宮殿／未公開インタビュー】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_352596?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_3min_261119_yt_WMYSMvlelE0",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_3min_261119_yt_WMYSMvlelE0",
+        "いま絶好調のLCC（格安航空）がある。その名は「ZIPAIR Tokyo（ジップエア トーキョー）」産声を上げたのはコロナ禍の2020年。記念すべき初便の乗客は、まさかの「2人」だった。しかし、そこから快進撃が始まる。人気の秘密はLCCならではの圧倒的な安さ。なのに従来のLCCのイメージを覆す快適さだ。機内では高速Wi-Fiが無料で使い放題、高騰が続く燃油サーチャージはなんとゼロ。足を伸ばして眠れるフルフラットシートまで完備している。異例なのはサービスだけではない。CA（客室乗務員）がマーケティングや広報業務までこなすマルチタスクなど、驚きの働き方も…。この型破りな航空ベンチャーを仕掛けたのは、なんと日本航空JALだった。知られざる、空の快進撃に迫る！",
+        "#ジップエア #JAL #LCC #ZIPAIRTokyo #航空会社 #スターリンク #空港 #ボーイング787 #航空神社 #深田康裕 #日本航空協会 #植木義晴 #金原ひとみ #ヒャダイン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "WMYSMvlelE0"
+    },
+    {
+      "id": "91166d1adb1d",
+      "source": "uno",
+      "title": "「司会者の哲学」は「階級」を超えられるのか（野村高文さんとの議論を通じて）",
+      "url": "https://note.com/wakusei2nduno/n/nb8d63cfe4e4b",
+      "date": "2026-12-10T07:12:49+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/347512908/rectangle_large_type_2_f3559c00deed92e7ecd8d23e54a9ae6d.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "久しぶりに野村高文さんと話した。",
+        "先日の竹下隆一郎さんとの対談を受けての、続編的な内容だ。詳細は動画の方を観てもらいたいのだけれど、要するにまず、2010年代後半に初期NewsPicks（遅れてきたシリコンバレー・コンプレックス層への戦略的マーケティング）＋箕輪厚介（それを背景にした自己啓発）の時代があって、結果的にそのカウンターとして機能したものの一つが若いビジネスパーソン向けの教養系ポッドキャストの類だ。"
+      ],
+      "truncated": true
+    },
     {
       "id": "14efc79c6e5d",
       "source": "kazobara",
@@ -8124,21 +8224,6 @@
         "また本当にありがたいことに、Substack内の日本を拠点とするトップの出版物にて5位になることができた、改めて皆さんありがとうございます！",
         "各国のランキングを見ることができるので、興味深い出版物を探す時にも活用できるかもしれない。",
         "私たちは受動的なAIの時代にいる"
-      ],
-      "truncated": true
-    },
-    {
-      "id": "ec7bce654c58",
-      "source": "uno",
-      "title": "文化系のための『マタギドライヴ』の読み方（#1 用語解説）",
-      "url": "https://note.com/wakusei2nduno/n/n4b4b4758601f",
-      "date": "2026-08-26T08:01:02+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/307124815/rectangle_large_type_2_6d43a894460a199695387c45cce6aff1.jpeg?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "はじめに",
-        "さて、ついに（8年かかりました）落合陽一『マタギドライヴ：計算機自然の辺縁における脱人間知性的文明論』が僕の主宰するPLANETSから、9月23日に刊行される。"
       ],
       "truncated": true
     },
