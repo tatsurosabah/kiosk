@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:52:37.320145+00:00",
+  "updated": "2026-12-11T11:27:08.212134+00:00",
   "sources": [
     {
       "id": "uno",
@@ -114,9 +114,47 @@
   "generated_by": "fetch.py",
   "articles": [
     {
+      "id": "48cdeb740d6a",
+      "source": "cambria",
+      "title": "ウイスキーの“ゴッドファーザー” 肥土伊知郎の熱きモノづくりの真髄【カンブリア宮殿】",
+      "url": "https://www.youtube.com/watch?v=yZ6QuZGa1xA",
+      "date": "2026-12-11T11:00:20+00:00",
+      "image": "https://i2.ytimg.com/vi/yZ6QuZGa1xA/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴（37分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_353805?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261210_yt_yZ6QuZGa1xA",
+        "▼１億円で落札も！「イチローズモルト」なぜここまで高騰？廃棄寸前から逆転を起こしたトップに迫る【カンブリア宮殿／スタジオ完全版】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354026?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261210_yt_yZ6QuZGa1xA",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261210_yt_yZ6QuZGa1xA",
+        "世界的な品評会で最高賞を連発し、オークションでは約1億円の値がつくなど、世界中の愛好家を熱狂させる「イチローズモルト」。その原点は、実家の酒蔵の倒産危機とウイスキー原酒の廃棄処分を迫られるという絶望からのスタートだった。秩父の風土と独自のクラフトマンシップで世界的快挙を成し遂げた肥土伊知郎の、不屈の逆転劇と熱きモノづくりの真髄に迫る！",
+        "#イチローズモルト #ウイスキー #蒸留所 #秩父 #ウイスキーライブパリ #ベンチャーウイスキー #金原ひとみ #ヒャダイン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "yZ6QuZGa1xA"
+    },
+    {
+      "id": "8ff036bd60e1",
+      "source": "kazobara",
+      "title": "「キャラ経済 」強みを活かす3つのワークの話-541号-",
+      "url": "https://note.com/kazobara/n/n837cc195fb69",
+      "date": "2026-12-10T22:00:00+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/343782252/rectangle_large_type_2_0e16fa025cd16551859a66f97fa5531e.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "（2020年2月24日 過去解説動画を記事化しました）",
+        "キャラ経済において自分のキャラの意味を増やす方法は「強み」と「好き」で、好きが昇華されたのが「信念」。この「強み」を診断するストレングスファインダーについて、みなさんから「どう活用したらいいかわからない」というコメントをいただきました。"
+      ],
+      "truncated": true
+    },
+    {
       "id": "a5a2080afc02",
       "source": "cambria",
-      "title": "カンブリア宮殿【アロンアルファだけじゃない！　生活を支える大手化学メーカー】予告",
+      "title": "カンブリア宮殿【アロンアルフアだけじゃない！　生活を支える大手化学メーカー】予告",
       "url": "https://www.youtube.com/watch?v=FYw17v7oLkk",
       "date": "2026-12-10T14:54:29+00:00",
       "image": "https://i3.ytimg.com/vi/FYw17v7oLkk/hqdefault.jpg",
@@ -6650,21 +6688,6 @@
       "truncated": true
     },
     {
-      "id": "39d5f9abe58f",
-      "source": "kazobara",
-      "title": "AI時代だから「アナログのチカラ」に光をあてる - TEDxMelbourneいってきたよ",
-      "url": "https://note.com/kazobara/n/ne2f6ceb201bf",
-      "date": "2026-09-16T00:40:07+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/314173537/rectangle_large_type_2_96b62569312db13328891626fa92530e.png?width=800",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "スマホを紙袋に封印した夜、僕らは「人間」の再起動ボタンを押した",
-        "画面の通知に1日何十回も追いかけられ、生成AIが数秒で「最適解」を出してくれる現代。僕たちは歴史上、最も便利で摩擦のない世界を生きています。けれど、ふと胸の奥がスカスカするような、奇妙な孤立感や疲れを感じることはありませんか？"
-      ],
-      "truncated": true
-    },
-    {
       "id": "4eec6996401d",
       "source": "breakthrough",
       "title": "睡眠障害が引き起こす経済損失は年間20兆円！睡眠不足大国を救う “眠りの謎”を解明する最先端研究【ブレイクスルー 再アップ】",
@@ -9165,32 +9188,6 @@
       "truncated": false,
       "kind": "video",
       "video": "tq-nMVjiV3U"
-    },
-    {
-      "id": "301083fd6061",
-      "source": "cambria",
-      "title": "カンブリア宮殿【驚異の大進化！　味の素 世界攻略の舞台裏】予告",
-      "url": "https://www.youtube.com/watch?v=lOpB0GzOrfg",
-      "date": "2026-08-13T14:54:33+00:00",
-      "image": "https://i1.ytimg.com/vi/lOpB0GzOrfg/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "【8月20日(木)夜11時6分放送】",
-        "油と水を使わずに焼ける「冷凍ギョーザ」が大ヒットの味の素。知らないうちに大進化を遂げていた、味の素の実像と強さの秘密に迫る！",
-        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
-        "【ゲスト】味の素　社長　中村茂雄",
-        "【ＭＣ】金原ひとみ　ヒャダイン",
-        "「カンブリア宮殿」最新回や過去の放送、TV番組未公開が見放題！",
-        "■テレ東BIZ",
-        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
-        "■番組HP",
-        "https://www.tv-tokyo.co.jp/cambria/",
-        "#カンブリア宮殿 #金原ひとみ #ヒャダイン #味の素"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "lOpB0GzOrfg"
     },
     {
       "id": "c408a81cb24a",
