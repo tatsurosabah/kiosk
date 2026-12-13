@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:35:03.598973+00:00",
+  "updated": "2026-12-13T00:59:39.450796+00:00",
   "sources": [
     {
       "id": "uno",
@@ -114,6 +114,110 @@
   "generated_by": "fetch.py",
   "articles": [
     {
+      "id": "4afeda94c16d",
+      "source": "uno",
+      "title": "「庭」「公園」「森（河原）」 これからの「公共」空間を考える",
+      "url": "https://note.com/wakusei2nduno/n/n5f16d4115d8a",
+      "date": "2026-12-12T23:18:50+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/348809412/rectangle_large_type_2_f654bd582ab6703a0a38c07f252492af.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "「庭プロジェクト」で京都市に視察に行き、公開イベントで議論をしてきた。詳細は少し後に研究会としてレポートを出すことになると思うのだけど、今回の対象は北区の船岡山とその周辺のエリアだ。",
+        "庭プロジェクト | 遅いインターネットSNSのプラットフォームがインターネットをどうしようもなく拙速に、窮屈にしてしまっているいま、もっと人間が自由に慣れる場所slowinternet.jp"
+      ],
+      "truncated": true
+    },
+    {
+      "id": "5565bd1c94e6",
+      "source": "crossdig",
+      "title": "【3年でEV車は約14倍に】中国EVを大量に購入・組み立て／ガソリン車の輸入を禁止し「EV1本」／ でも車の所有率は世界最低クラス／「最貧国」の一つ エチオピアの賭け",
+      "url": "https://www.youtube.com/watch?v=6OT8fAhd_XU",
+      "date": "2026-12-12T23:00:27+00:00",
+      "image": "https://i3.ytimg.com/vi/6OT8fAhd_XU/hqdefault.jpg",
+      "author": "TBS CROSS DIG with Bloomberg",
+      "subtitle": "",
+      "body": [
+        "https://youtube.com/@tbs_bloomberg",
+        "👆チャンネル登録・高評価をよろしくお願いします",
+        "2024年にガソリン車を禁止したエチオピア。車の所有率は世界最低クラスながら、EV普及率では世界の最先端を走っています。その理由とは？",
+        "（ブルームバーグ 2026年11月4日 配信）",
+        "▼TBS CROSS DIG with Bloomberg",
+        "https://newsdig.tbs.co.jp/list/withbloomberg",
+        "▼公式Xアカウント",
+        "https://x.com/tbs_bloomberg",
+        "#tbs #crossdig #ev"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "6OT8fAhd_XU"
+    },
+    {
+      "id": "bbc4a67021d2",
+      "source": "gaia",
+      "title": "82歳が奮闘！ ジーバーFOODおむすびと豚汁の食堂を立て直す秘策とは【ガイアの夜明け】",
+      "url": "https://www.youtube.com/watch?v=xu-SUbH8_nU",
+      "date": "2026-12-12T10:00:25+00:00",
+      "image": "https://i1.ytimg.com/vi/xu-SUbH8_nU/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴（43分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_352493?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_3min_261120_yt_xu-SUbH8_nU",
+        "▼本編では伝えきれなかったエピソード「東洋ライス92歳会長が金芽米の“おむすび”新戦略」▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_352826?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_3min_261120_yt_xu-SUbH8_nU",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_3min_261120_yt_xu-SUbH8_nU",
+        "超高齢社会の日本。長寿は喜ばしい反面、高齢化率が高まれば、社会保障費の増大や孤独な高齢者の増加など課題もでてくる。そんな課題を、“シニアの力を生かして解決する”という逆転の発想で、2022年に仙台で誕生した「60歳以上」が働く条件という「ジーバーFOOD」。前回の放送から1年半、取材した仙台の本店はコストが事業を圧迫し、閉鎖に追い込まれていた。居酒屋を間借りして「おむすび食堂」を始めるも、売り上げが上がらず大ピンチに。果たして、店を存続させることはできるのか…。新たな売り上げアップ戦略を追う。一方、横浜では相模鉄道を傘下に持つ「相鉄ホールディングス」とジーバーFOODがタッグを組んだビッグプロジェクトが動き出していた。ビジネス性と社会性を追求するシニアたちの挑戦は、さまざまな企業の協力により「全国100店舗展開」へと飛躍を遂げようとしていた。世界がうらやむ高齢社会を目指して進化を続ける姿を追う。",
+        "#ガイアの夜明け #ジーバーFOOD #大町街仲食堂 #おむすび #高齢社会 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "xu-SUbH8_nU"
+    },
+    {
+      "id": "6d5214f6c5a9",
+      "source": "joho",
+      "title": "【日本人注意】AIバブルの裏側で、悲惨な事件が起きていた",
+      "url": "https://www.youtube.com/watch?v=bMZNwSIFkq0",
+      "date": "2026-12-12T03:00:26+00:00",
+      "image": "https://i3.ytimg.com/vi/bMZNwSIFkq0/hqdefault.jpg",
+      "author": "NewsPicks /ニューズピックス",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴はこちらから",
+        "https://npx.me/s/nPPfCqyt",
+        "▼10日間無料トライアル実施中",
+        "https://s.npx.me/ySXyEJt8",
+        "-------------------------------------------------------------",
+        "アメリカでスルーされ続けてきたアジア人が声を上げ始めました。感謝祭前夜、ニューヨークの地下鉄で中国人男性が10代の3人組に踏みつけられ命を落とした事件。遺族への寄付は800万ドルを超え、数千人のアジア系がブルックリン橋を行進しました。一方、マイノリティの味方を掲げてきた左派の沈黙に批判が噴出し、人気俳優の人種発言は大炎上。そして、アジア系が右派に流れるトリガーとは…。日本人も他人事ではない、アメリカのアジア人問題を考えます。",
+        "▼目次",
+        "00:00 オープニング",
+        "04:30 感謝祭前夜、地下鉄の惨劇",
+        "08:18 人気市長に向かった「矛先」",
+        "14:52 なぜアジア人はスルーされるのか",
+        "17:33 AOCは「ネズミのように隠れている」",
+        "▶フル版では…",
+        "👉️アジア系人気俳優の「人種」発言が大炎上",
+        "👉️アジア人が怒る2つのトリガー",
+        "👉️実はテストこそ「平等」",
+        "👉️今週のお便り紹介",
+        "…などなど",
+        "▼出演",
+        "森川潤（NewsPicks NY支局長）",
+        "https://bit.ly/3X4Z5ln",
+        "後藤直義（NewsPicks 編集委員／NY支局）",
+        "https://bit.ly/3CW2TOT",
+        "👇️2人への質問、お便り、メッセージは…👇️",
+        "joho_newspicks@uzabase.com",
+        "公式Xはじめました。フォローお願いします！",
+        "https://x.com/shukanjoho_SNS"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "bMZNwSIFkq0"
+    },
+    {
       "id": "cdfcea5ca378",
       "source": "kazobara",
       "title": "[オススメ]10年使えるAI根幹理解できる動画の紹介と、AIストーリー化の副作用",
@@ -128,6 +232,32 @@
         "https://www.youtube.com/watch?v=17KlVSI9x9Y"
       ],
       "truncated": true
+    },
+    {
+      "id": "0048ee492deb",
+      "source": "gaia",
+      "title": "ガイアの夜明け【群馬“温泉”ウォーズ～町の魅力をどうつくる？～】予告",
+      "url": "https://www.youtube.com/watch?v=u6088h-CvG4",
+      "date": "2026-12-11T13:53:07+00:00",
+      "image": "https://i2.ytimg.com/vi/u6088h-CvG4/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "【12月18日(金)夜10時放送】",
+        "温泉地の“二極化”を乗り越えるには何が必要なのか？王者・草津温泉の強さの秘密をひもとき、再生に挑む水上温泉の闘いを見つめる。",
+        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
+        "【案内人】長谷川博己",
+        "【ナレーター】田中哲司",
+        "「ガイアの夜明け」最新回や過去の放送、TV番組未公開が見放題！",
+        "■テレ東BIZ",
+        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
+        "■番組HP",
+        "https://www.tv-tokyo.co.jp/gaia/",
+        "#ガイアの夜明け"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "u6088h-CvG4"
     },
     {
       "id": "48cdeb740d6a",
@@ -8286,20 +8416,6 @@
       "video": "wLr6VsBILA0"
     },
     {
-      "id": "a8f9d2af0390",
-      "source": "uno",
-      "title": "洞窟で暮らすハチワレを救いたい（イオンとフラット35をアップデートする）",
-      "url": "https://note.com/wakusei2nduno/n/nee0acb98a86e",
-      "date": "2026-08-27T14:30:38+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/307636153/rectangle_large_type_2_5d7d8172723e71852ed7ec90ae75fa12.png?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "今日も、僕が主催する研究会で「ちいかわ化する社会」の話になった。"
-      ],
-      "truncated": true
-    },
-    {
       "id": "971f05ced911",
       "source": "gaia",
       "title": "埼玉名物！ご当地路線バスの新たな挑戦 イーグルバス谷島賢社長【ガイアの夜明け『あの主人公はいま』】#97",
@@ -9379,29 +9495,6 @@
         "そのほかの購読者限定コンテンツにアクセスできます。"
       ],
       "truncated": true
-    },
-    {
-      "id": "68c0be5ad846",
-      "source": "gaia",
-      "title": "ジャングリア沖縄 開業1年･･･SNS大炎上からの反転攻勢と知られざる地元の“その後”に密着！【ガイアの夜明け】",
-      "url": "https://www.youtube.com/watch?v=_Y-vs1Nuhdo",
-      "date": "2026-08-10T11:00:25+00:00",
-      "image": "https://i4.ytimg.com/vi/_Y-vs1Nuhdo/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "▼番組のフル視聴（43分）はこちらから▼",
-        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_345877?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_260807_yt__Y-vs1Nuhdo",
-        "▼本編では伝えきれなかったエピソード「パークと関係は？地域の『水量減少問題』は今」▼",
-        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_346229?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_260807_yt__Y-vs1Nuhdo",
-        "▼「テレ東BIZ」会員登録はこちら▼",
-        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_260807_yt__Y-vs1Nuhdo",
-        "2025年7月、沖縄北部に“新たな経済圏”を作り出すべく誕生した「ジャングリア沖縄」。ところが開業直後、大半のアトラクションで数時間の待ち時間が発生し、ほとんど楽しめなかった来園客から批判が殺到。さらに、広大な敷地内に屋根付き施設がレストラン程度しかなく、炎天下に取り残された客の不満がSNSで炎上し、イメージ悪化の要因となってしまった。運営会社のジャパンエンターテイメントも手をこまねいていたわけではない。通常の1日チケットの半額以下の手軽なチケットを発売したほか、受付後は列を離れて自由行動できるサービスも導入。さらにオペレーションを根本から見直し、300分を超えていた待ち時間を最大60分程度にまで短縮させた。しかし、一度ついたネガティブな印象は払拭しきれず、客足の低迷が続き当初想定した入場者数には届いていない。そうした中、副社長の佐藤大介さんは巻き返しを図るべく、新たな戦略を推し進めていた。果たしてその行方はー。一方、“新たな経済圏”の核となるはずだったジャングリア、その風に乗ろうと意気込んでいた地域事業者にも落胆の声が広がっていた。開業に合わせて近隣にオープンした飲食店は、今どうなっているのか…。開業から1年。『ガイア』だけが見つめたジャングリアの反転攻勢と知られざる、地域の“その後”を描く。",
-        "#ガイアの夜明け #ジャングリア #森岡毅 #沖縄 #刀 #観光 #テーマパーク #テレビ東京 #テレ東BIZ"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "_Y-vs1Nuhdo"
     },
     {
       "id": "3bff98d1c09c",
