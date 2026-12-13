@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:59:39.450796+00:00",
+  "updated": "2026-12-13T17:12:01.969539+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,52 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "f1b04f39cdff",
+      "source": "gaia",
+      "title": "フィジカルAIで物流センターの省人化に挑む日本のユニコーン企業「Mujin」　創業者2人に独占インタビュー!【ガイア もう一つのエピソード】",
+      "url": "https://www.youtube.com/watch?v=w2gYzjNzy3g",
+      "date": "2026-12-13T09:00:12+00:00",
+      "image": "https://i4.ytimg.com/vi/w2gYzjNzy3g/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼「もう一つのエピソード」フルバージョン（13分）は「テレ東BIZ」で配信中（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_351999?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_episode_261106_yt_w2gYzjNzy3g",
+        "※2026年11月6日に配信したコンテンツの一部です。",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_episode_261106_yt_w2gYzjNzy3g",
+        "▼ガイアの夜明け「テレ東系日米経済WEEK フィジカルAI ～ニッポンの勝ち筋～」の本編はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_351641?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_episode_261106_yt_w2gYzjNzy3g",
+        "日本のユニコーン企業Mujin CEOの滝野一征さんと、共同創業者でCTOのロセン・デアンコウさんが顔をそろえた独占インタビュー。2026年11月6日放送のガイアの夜明け「フィジカルAI　ニッポンの勝ち筋」で紹介したMujinは、自動化技術で物流に革命を起こすかもしれない注目企業だ。その2人の共同創業者が出会いや創業のきっかけ、今後の目標を明かした。",
+        "#ガイアの夜明け #AI #Mujin #ROS #物流 #フィジカルAI #省人化 #自動化 #開発 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "w2gYzjNzy3g"
+    },
+    {
+      "id": "7c2919dcde5e",
+      "source": "rikei",
+      "title": "AIよ、これだけは解くな！インターネット社会を崩壊させかねない「P対NP問題」の脅威【橋本幸治の理系通信】",
+      "url": "https://www.youtube.com/watch?v=-JG481CRc8I",
+      "date": "2026-12-13T06:00:13+00:00",
+      "image": "https://i2.ytimg.com/vi/-JG481CRc8I/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "フル視聴はコチラ▶https://txbiz.tv-tokyo.co.jp/rikei/vod/post_354224?utm_source=youtube&utm_medium=video&utm_campaign=rikei_261211_yt_-JG481CRc8I",
+        "理系通信、今回のテーマは「P対NP問題」です。",
+        "AIが次々と数学の未解決問題を解き始める中、決着の仕方によっては世界を大混乱に陥れかねない超難問があります。100万ドルの賞金がかけられているミレニアム懸賞問題の一つ「P対NP問題」です。",
+        "仮に「P＝NP」が証明されれば、現代の暗号技術が根底から揺らぐ可能性があるのです。",
+        "そもそもP対NP問題とは何なのか？ なぜ暗号技術の脅威となるのか？ AIによって解かれる日は迫っているのか？ そして、私たちはその“Xデー”に備えることができるのか？",
+        "国際情報オリンピック金メダリストで、東京大学大学院修士課程の米田優峻氏をゲストに迎え、世界を一変させかねない人類最大級の未解決問題を徹底解説します。",
+        "＃ミレニアム懸賞問題　＃暗号　＃P対NP問題　＃数学　＃アルゴリズム　＃競技プログラミング　＃AI　＃米田優峻　＃橋本幸治"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "-JG481CRc8I"
+    },
     {
       "id": "4afeda94c16d",
       "source": "uno",
@@ -9371,32 +9417,6 @@
       "truncated": false,
       "kind": "video",
       "video": "WS5Z5Pg1duc"
-    },
-    {
-      "id": "d7509d1bbbf3",
-      "source": "gaia",
-      "title": "ガイアの夜明け【幸せを生む！パンとおにぎり～成長より持続、食の新戦略～】予告",
-      "url": "https://www.youtube.com/watch?v=PotPL1SxdGI",
-      "date": "2026-08-14T13:53:21+00:00",
-      "image": "https://i1.ytimg.com/vi/PotPL1SxdGI/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "【8月21日(金)夜10時放送】",
-        "京都で100食限定の食堂を営み、「売り上げを減らそう」と訴えた女性経営者。ガイアが追った２人の主人公は、その後どんな道を歩んだのか。",
-        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
-        "【案内人】長谷川博己",
-        "【ナレーター】田中哲司",
-        "「ガイアの夜明け」最新回や過去の放送、TV番組未公開が見放題！",
-        "■テレ東BIZ",
-        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
-        "■番組HP",
-        "https://www.tv-tokyo.co.jp/gaia/",
-        "#ガイアの夜明け"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "PotPL1SxdGI"
     },
     {
       "id": "09379771a438",
