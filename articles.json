@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:12:01.969539+00:00",
+  "updated": "2026-12-14T09:54:02.522768+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,35 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "6a644fc63250",
+      "source": "kazobara",
+      "title": "写真を送って「すごいね」で終わるか、「いつ行く？」と返ってくるか。西野亮廣さんの『モフギュウギュウ展』がえぐい。 -好奇心のすきまを設計する-",
+      "url": "https://note.com/kazobara/n/n056779b8674d",
+      "date": "2026-12-14T01:26:06+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/349401248/rectangle_large_type_2_17c9352e444a8ca7c8f555efa3f8c0b2.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "たとえば、友達に一枚の写真を送るじゃないですか。",
+        "「すごいね！」と返ってくる。"
+      ],
+      "truncated": true
+    },
+    {
+      "id": "6c0a7102fced",
+      "source": "uno",
+      "title": "「とりあえず共同体（コミュニティ）が大事」という思考停止の罠について",
+      "url": "https://note.com/wakusei2nduno/n/n0ec1a16fc319",
+      "date": "2026-12-13T23:53:07+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/349276089/rectangle_large_type_2_f6585cb1a6cffb8e3d23a88c3f2fdd1d.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "さて、昨日はこのコンペの最終公開審査のゲスト審査員をやって来た。今日はそこで考えたことを書こうと思う。"
+      ],
+      "truncated": true
+    },
     {
       "id": "f1b04f39cdff",
       "source": "gaia",
@@ -6758,21 +6787,6 @@
       "video": "7TlkoFAv_9w"
     },
     {
-      "id": "9cd0064f3e9f",
-      "source": "kazobara",
-      "title": "1億ダウンロード突破のポッドキャスターが語る「今ゼロから発信を始めるなら絶対にやるべき8つの非常識な戦略」",
-      "url": "https://note.com/kazobara/n/n21ac30f0b318",
-      "date": "2026-09-18T22:00:00+00:00",
-      "image": "",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "「SNSで発信を始めたいけれど、何から手をつければいいかわからない」 「毎日投稿しているのに、数字が伸びずに疲弊している」",
-        "そんな悩みを抱えるすべてのクリエイターやビジネスパーソンに向けて、5年間でポッドキャスト1億回ダウンロード、YouTube登録者100万人を達成した『My First Million』のホスト、サム・パー（Sam Parr）が「今ゼロから再スタートするならこうやる」という8つの非常識な戦略（Non-obvious Advice）を明かしました。この内容がよかったので今日は皆さんにシェア"
-      ],
-      "truncated": true
-    },
-    {
       "id": "d021fa744582",
       "source": "gaia",
       "title": "ガイアの夜明け【脱・“串カツ田中”で勝つ！～成功体験を捨て、大改装に大幅値下げ～】予告",
@@ -8374,20 +8388,6 @@
       "truncated": false,
       "kind": "video",
       "video": "Btufiz6cncw"
-    },
-    {
-      "id": "4916b4b94a71",
-      "source": "uno",
-      "title": "「死の終焉」について：文化系のための『マタギドライヴ』の読み方 #2 序章",
-      "url": "https://note.com/wakusei2nduno/n/nd488199068eb",
-      "date": "2026-08-28T11:16:49+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/309850376/rectangle_large_type_2_ed33069d01801cf6117c4399e532e552.png?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "さて、落合陽一『マタギドライヴ』読解の2回目を始めよう。僕は編集長の最終確認を兼ねてこの解説を書くために、改めて1ページ目から読んでいるが、この本は1ページあたりの理論の圧縮度が凄まじい（90年代の柄谷行人を思わせる）。自社の本ながら、なんて勉強になる本なんだと感動している。歯ごたえのある本だけれど、食らいついて読めば得るものは計り知れないと思う。僕も粘り強く解説していくので、着いてきて欲しい。"
-      ],
-      "truncated": true
     },
     {
       "id": "7fc57708be6c",
