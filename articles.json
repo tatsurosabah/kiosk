@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:25:18.976689+00:00",
+  "updated": "2026-12-17T18:15:02.440565+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,70 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "33e2d926e1e5",
+      "source": "cambria",
+      "title": "カンブリア宮殿【世界を熱狂させる常識破りの戦略！】予告",
+      "url": "https://www.youtube.com/watch?v=A2QWek179jE",
+      "date": "2026-12-17T14:54:12+00:00",
+      "image": "https://i2.ytimg.com/vi/A2QWek179jE/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "【12月24日(木)夜11時6分放送】",
+        "世界中で熱狂的なファンを増やし続けているニッポンの手帳がある。2001年に誕生した「ほぼ日手帳」だ。「ほぼ日」ならではの、常識破りの戦略を徹底解剖する！",
+        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
+        "【ゲスト】ほぼ日　会長　糸井重里　社長　小泉絢子",
+        "【ＭＣ】金原ひとみ　ヒャダイン",
+        "「カンブリア宮殿」最新回や過去の放送、TV番組未公開が見放題！",
+        "■テレ東BIZ",
+        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
+        "■番組HP",
+        "https://www.tv-tokyo.co.jp/cambria/",
+        "#カンブリア宮殿 #金原ひとみ #ヒャダイン #ほぼ日 #糸井重里"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "A2QWek179jE"
+    },
+    {
+      "id": "1200e90ac2f0",
+      "source": "uno",
+      "title": "『ポリティカルパン』と「落とし所」の問題",
+      "url": "https://note.com/wakusei2nduno/n/nb347ac1df634",
+      "date": "2026-12-17T11:25:29+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/351196975/rectangle_large_type_2_0ff61a00727caabb3f450077985a3e41.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "やはり『ポリティカルパン』については書いておく必要があるだろう。例によって、座談会も既に収録してあるので、そちらも参考にしてほしい。"
+      ],
+      "truncated": true
+    },
+    {
+      "id": "d46f285b3e8e",
+      "source": "ochiai",
+      "title": "【まさかピアニストになるとは】世界注目の角野隼斗が100分の告白…坂本龍一の存在、AI×音楽の可能性、ピアノとの出会いは？「圧倒された」カーネギーホール、クラシック像、Cateenかてぃん【落合陽一】",
+      "url": "https://www.youtube.com/watch?v=fduNDhkxTgw",
+      "date": "2026-12-17T11:00:23+00:00",
+      "image": "https://i3.ytimg.com/vi/fduNDhkxTgw/hqdefault.jpg",
+      "author": "NewsPicks /ニューズピックス",
+      "subtitle": "",
+      "body": [
+        "番組のフル視聴（98分）はこちらから",
+        "https://npx.me/s/fe9Gx3JX",
+        "10日間無料トライアル実施中",
+        "https://s.npx.me/ySXyEJt8",
+        "_____",
+        "数々のコンクールで受賞を重ね、2025年のKアリーナ横浜公演は「屋内のソロピアノリサイタルで販売されたチケットの最多枚数」としてギネス世界記録に認定されたピアニスト、角野隼斗氏。さらに、「Cateen（かてぃん）」名義のYouTubeチャンネルは登録者数160万人を突破し、デジタル時代におけるクラシック音楽の新たな発信者として、世界中から注目を集めている。そんな角野氏は、ピアニストとして活動する一方、研究者の道も模索していた。AI時代に、人間の生演奏に残るものとは？新しい音楽は、どう生まれていくのか？",
+        "クラシックと人間とAIが織りなす旋律を落合陽一と共に探る。",
+        "ゲスト：角野隼斗（ピアニスト）",
+        "#角野隼斗 #かてぃん #落合陽一 #HayatoSumino #Cateen #坂本龍一 #ピアニスト #クラシック #カーネギーホール #NewsPicks"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "fduNDhkxTgw"
+    },
     {
       "id": "0ccd4b62ddd4",
       "source": "slowtimes",
@@ -8200,20 +8264,6 @@
       "video": "WnJ_1tyKzuA"
     },
     {
-      "id": "a8caa10bce40",
-      "source": "uno",
-      "title": "『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』と「時代」の問題",
-      "url": "https://note.com/wakusei2nduno/n/n92cc422821ef",
-      "date": "2026-09-02T04:01:40+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/309477061/rectangle_large_type_2_a6a465c25ec4d6c3147670972989c680.jpg?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "出張に行っていたので取り上げるのが遅くなってしまったが、公開中の『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』についての座談会を行った。細かい内容は動画のほうを観てほしいのだが、ここではそこでの議論を経て考えたことを簡単にまとめておきたい。"
-      ],
-      "truncated": true
-    },
-    {
       "id": "7e3acb648fdb",
       "source": "rikei",
       "title": "エヌビディアの牙城を崩す！プリファードのAI半導体とは？／世界シェアトップ目指すキオクシアの超高速SSDとは？キーマンに直撃！【橋本幸治の理系通信】",
@@ -9551,27 +9601,6 @@
       "truncated": false,
       "kind": "video",
       "video": "Hr_01JEk7Qo"
-    },
-    {
-      "id": "573f5ccd413f",
-      "source": "cambria",
-      "title": "「サトウのごはん」から「じゃがりこ」まで・・・知られざる「容器」シェアNo. 1企業！トップが語る・・・ヒット商品を生む秘訣とは？　～東洋製罐GHD大塚一男会長～【カンブリア宮殿／未公開インタビュー】",
-      "url": "https://www.youtube.com/watch?v=tq-nMVjiV3U",
-      "date": "2026-08-14T08:00:03+00:00",
-      "image": "https://i1.ytimg.com/vi/tq-nMVjiV3U/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "▼インタビューのフルバージョン(21分)は「テレ東BIZ」で配信中！▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_346547?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260806_yt_tq-nMVjiV3U",
-        "▼2026年8月13日OA『知られざる巨大黒子企業』【カンブリア宮殿】▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_346329?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260806_yt_tq-nMVjiV3U",
-        "2026年8月13日放送の『知られざる巨大黒子企業』で取材した、東洋製罐GHD・大塚一男会長のインタビューをテレ東BIZで限定配信します。 「ヒット商品を支える容器シェアNo.1企業としての強み」「氷結“ダイヤカット缶”の誕生秘話」「イノベーションを起こし続ける極意」など、詳しく聞きました。",
-        "#東洋製罐　#容器　#缶　#瓶　#ペットボトル　#ボンカレー　#キユーピー　#じゃがりこ　#氷結　#サトウのごはん　#カンブリア宮殿　#番組未公開"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "tq-nMVjiV3U"
     },
     {
       "id": "c408a81cb24a",
