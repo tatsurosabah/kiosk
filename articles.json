@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:21:44.746290+00:00",
+  "updated": "2026-12-17T02:06:41.915264+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,24 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "0ccd4b62ddd4",
+      "source": "slowtimes",
+      "title": "#55 「見守り」が奪うもの",
+      "url": "https://slowtimesjp.substack.com/p/55-the-age-of-surveillance",
+      "date": "2026-12-16T22:05:30+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/8bcf5404-c2f7-47a1-b9be-728f6866863a_1734x907.png",
+      "author": "Tetsuro Miyatake",
+      "subtitle": "位置情報の時代に消えていく逸脱と主体性",
+      "body": [
+        "今週はなんと、Substackチームのお二人と直接会う機会に恵まれた。貴重な来日のタイミングでお時間をセットいただきありがとうございました！",
+        "@hamishmckenzie)と日本責任者の伊藤さん(@nobi201101)と日本のSubstackについて話しました！\\n\\nThanks Hamish and Ito-san for hanging out. Looking forward to seeing Substack grow here. \",\"username\":\"tmiyatake1\",\"name\":\"Tetsuro Miyatake\",\"profile_image_url\":\"https://pbs.substack.com/profile_images/1788226644341334016/u9pztrH9_normal.jpg\",\"date\":\"2026-12-16T00:10:00.000Z\",\"photos\":[{\"img_url\":\"https://pbs.substack.com/media/HZnjVApaoAEDFH2.jpg\",\"link_url\":\"https://t.co/L8zNfOtHCg\"}],\"quoted_tweet\":{},\"reply_count\":1,\"retweet_count\":2,\"like_count\":22,\"impression_count\":4434,\"expanded_url\":null,\"video_url\":null,\"video_preview_media_key\":null,\"belowTheFold\":false}\" data-component-name=\"Twitter2ToDOM\">",
+        "引き続き、気を引き締めて、みなさんにとって何か発見につながるような記事の執筆に取り組んでいきたいと思う。いつも口コミ、購読などで支えてくださる皆さん、改めてありがとうございます。",
+        "このニュースレターは皆さんのシェアによって成長します。シェアは無料ですし、引き続き本ニュースレターを発行し続けるための大きな助けになります。",
+        "アメリカの親たちは、今や驚くべき粒度で子どもを監視することができる。ベビーモニターは録画するだけでなく、AIを活用して動き、監視対象の体温、睡眠パターンをも認識する。アメリカの一部の保育施設にはライブ配信機能があり、親は常に子どもの様子を確認することができる。"
+      ],
+      "truncated": true
+    },
     {
       "id": "8be4f5af7b81",
       "source": "uno",
