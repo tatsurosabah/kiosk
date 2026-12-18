@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:17:13.220086+00:00",
+  "updated": "2026-12-18T18:00:21.204287+00:00",
   "sources": [
     {
       "id": "uno",
@@ -114,6 +114,57 @@
   "generated_by": "fetch.py",
   "articles": [
     {
+      "id": "9920204f3e1f",
+      "source": "gaia",
+      "title": "ガイアの夜明け【“ドンキ”の野望！～激安スーパーの真実～】予告",
+      "url": "https://www.youtube.com/watch?v=fslGHGOQyZo",
+      "date": "2026-12-18T13:53:14+00:00",
+      "image": "https://i3.ytimg.com/vi/fslGHGOQyZo/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "【12月25日(金)夜10時放送】",
+        "老舗スーパー「オリンピック」。今年７月、そのオリンピックを買収したのが、ドン・キホーテを運営するPPIH。長年慣れ親しんだ売り場を、ドンキ流に変えることはできるのか。",
+        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
+        "【案内人】長谷川博己",
+        "【ナレーター】田中哲司",
+        "「ガイアの夜明け」最新回や過去の放送、TV番組未公開が見放題！",
+        "■テレ東BIZ",
+        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
+        "■番組HP",
+        "https://www.tv-tokyo.co.jp/gaia/",
+        "#ガイアの夜明け"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "fslGHGOQyZo"
+    },
+    {
+      "id": "bb05ec75dd9c",
+      "source": "cambria",
+      "title": "アロンアルフアで市場を席巻！時代の変化を先取る製品開発をする東亞合成の全貌に迫る【カンブリア宮殿】",
+      "url": "https://www.youtube.com/watch?v=RSL1GmJzmwU",
+      "date": "2026-12-18T11:00:24+00:00",
+      "image": "https://i3.ytimg.com/vi/RSL1GmJzmwU/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴（37分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354221?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261217_yt_RSL1GmJzmwU",
+        "▼瞬間接着剤「アロンアルフア」で圧倒的なシェアを持つ東亞合成。実は接着事業の売上は全体の1割未満。様々な分野で社会を支える化学企業の挑戦とは？【カンブリア宮殿／スタジオ完全版】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354400?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261217_yt_RSL1GmJzmwU",
+        "▼低迷期の会社で新規事業を立ち上げたトップが語る！多様な分野で社会課題と向き合う化学企業のこれからとは？～東亞合成 髙村美己志会長～【カンブリア宮殿／未公開インタビュー】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354570?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261217_yt_RSL1GmJzmwU",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261217_yt_RSL1GmJzmwU",
+        "瞬間接着剤の代名詞「アロンアルフア」。近年は、衝撃に強い製品や、耐水性・耐熱性を高めた製品など、20種類以上が販売されている。中でも大ヒットしているのが、光を当てると一瞬で固まる「アロンアルフア光」だ。硬化が早く、白化しにくいため、ハンドメイド作家や模型ファンから絶大な支持を集めている。製造しているのは、化学メーカーの東亞合成。接着剤だけでなく、半導体の製造に使われる化学品やモビリティ、メディカル、社会インフラなど、幅広い分野で事業を展開、常に、時代の変化を先取りしながら、いち早く製品を開発し市場を席巻してきた。「アロンアルフア」だけではない、知られざる化学メーカーの全貌に迫る。",
+        "#アロンアルフア #瞬間接着剤 #東亞合成 #アロンアルフア光 #タフパワー #矢作工業 #福澤桃介 #金原ひとみ #ヒャダイン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "RSL1GmJzmwU"
+    },
+    {
       "id": "0d5e57ab1b7a",
       "source": "nikkei",
       "title": "「隣人」は人型ロボット？ 神父「任せられることはAIに」",
@@ -211,7 +262,7 @@
     {
       "id": "d46f285b3e8e",
       "source": "ochiai",
-      "title": "【まさかピアニストになるとは】世界注目の角野隼斗が100分の告白…坂本龍一の存在、AI×音楽の可能性、ピアノとの出会いは？「圧倒された」カーネギーホール、クラシック像、Cateenかてぃん【落合陽一】",
+      "title": "【紅白出場決定】世界注目の角野隼斗が100分の告白「自分がピアニストになるとは…」坂本龍一の存在、AI×音楽の可能性、ピアノとの出会いは？圧倒された舞台、クラシック像、Cateenかてぃん【落合陽一】",
       "url": "https://www.youtube.com/watch?v=fduNDhkxTgw",
       "date": "2026-12-17T11:00:23+00:00",
       "image": "https://i3.ytimg.com/vi/fduNDhkxTgw/hqdefault.jpg",
@@ -226,7 +277,7 @@
         "数々のコンクールで受賞を重ね、2025年のKアリーナ横浜公演は「屋内のソロピアノリサイタルで販売されたチケットの最多枚数」としてギネス世界記録に認定されたピアニスト、角野隼斗氏。さらに、「Cateen（かてぃん）」名義のYouTubeチャンネルは登録者数160万人を突破し、デジタル時代におけるクラシック音楽の新たな発信者として、世界中から注目を集めている。そんな角野氏は、ピアニストとして活動する一方、研究者の道も模索していた。AI時代に、人間の生演奏に残るものとは？新しい音楽は、どう生まれていくのか？",
         "クラシックと人間とAIが織りなす旋律を落合陽一と共に探る。",
         "ゲスト：角野隼斗（ピアニスト）",
-        "#角野隼斗 #かてぃん #落合陽一 #HayatoSumino #Cateen #坂本龍一 #ピアニスト #クラシック #カーネギーホール #NewsPicks"
+        "#角野隼斗 #かてぃん #落合陽一 #HayatoSumino #Cateen #坂本龍一 #ピアニスト #クラシック #カーネギーホール #NewsPicks #紅白歌合戦"
       ],
       "truncated": false,
       "kind": "video",
@@ -9189,32 +9240,6 @@
       "truncated": true
     },
     {
-      "id": "e86755d672bd",
-      "source": "gaia",
-      "title": "ガイアの夜明け【続・株主になる選択肢～あの投資信託の舞台裏～】予告",
-      "url": "https://www.youtube.com/watch?v=N_YINu1uBVU",
-      "date": "2026-08-21T13:53:05+00:00",
-      "image": "https://i3.ytimg.com/vi/N_YINu1uBVU/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "【8月28日(金)夜10時放送】",
-        "市場全体に投資するのか、選び抜いた企業に投資するのか。どちらにも投資家から預かった大切な資産を未来に向けて投じ、それを磨いていくという投資の哲学があった。",
-        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
-        "【案内人】長谷川博己",
-        "【ナレーター】田中哲司",
-        "「ガイアの夜明け」最新回や過去の放送、TV番組未公開が見放題！",
-        "■テレ東BIZ",
-        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
-        "■番組HP",
-        "https://www.tv-tokyo.co.jp/gaia/",
-        "#ガイアの夜明け"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "N_YINu1uBVU"
-    },
-    {
       "id": "6984b1cb49da",
       "source": "lifeisbeautiful",
       "title": "自動運転のコストは、なぜ半分以下になったのか？",
@@ -9421,31 +9446,6 @@
         "そのほかの購読者限定コンテンツにアクセスできます。"
       ],
       "truncated": true
-    },
-    {
-      "id": "b5bbc1d6b53f",
-      "source": "cambria",
-      "title": "八重洲を変えた「日建設計」の街づくりとは？東京ミッドタウン設計の舞台裏へ【カンブリア宮殿】",
-      "url": "https://www.youtube.com/watch?v=jaEQEHmxpwk",
-      "date": "2026-08-19T10:00:11+00:00",
-      "image": "https://i3.ytimg.com/vi/jaEQEHmxpwk/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "▼番組のフル視聴（37分）はこちらから▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_345876?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_3min_260806_yt_jaEQEHmxpwk",
-        "▼知られざる最強の建築家集団！選ばれるワケとは？未放送のスタジオトークをイッキ見！【カンブリア宮殿／スタジオ完全版】▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_346138?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_3min_260806_yt_jaEQEHmxpwk",
-        "▼世界的建築家も認めた「日建設計」 個性豊かな建築家集団をまとめ上げるトップの素顔～日建設計・大松 敦 社長～【カンブリア宮殿／未公開インタビュー】▼",
-        "http://txbiz.tv-tokyo.co.jp/cambria/vod/post_346136?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_3min_260806_yt_jaEQEHmxpwk",
-        "▼「テレ東BIZ」会員登録はこちら▼",
-        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_3min_260806_yt_jaEQEHmxpwk",
-        "日建設計は今、単なる建築を超えた「街づくり」でも異彩を放っている。その象徴が、六本木の旧防衛庁跡地を劇的に変貌させた「東京ミッドタウン」の巨大プロジェクトだ。当時、この大規模開発の陣頭指揮を執ったのが、現社長の大松敦。日建設計にとっては、すべてを自社で設計できる千載一遇のチャンス。ところが大松は、安藤忠雄や隈研吾といった世界的建築家、さらにはアメリカの設計事務所など、主要な建築の外装デザインを“すべて他社に委託する”という決断をしたのだ。その意味とは？",
-        "#日建設計 #街づくり #八重洲口 #東京駅 #東京ミッドタウン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "jaEQEHmxpwk"
     },
     {
       "id": "6881e3d16c68",
