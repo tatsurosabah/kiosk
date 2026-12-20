@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:56:42.560361+00:00",
+  "updated": "2026-12-20T00:35:12.248272+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,30 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "f4c3e50d4b44",
+      "source": "crossdig",
+      "title": "【45憶ドル投入の効果は】独自調査では相次ぐ“基準値超え”／「腐った卵のような悪臭」／6億人に影響...胃腸の不調や爪の変形も／ガンジス川が抱える経済成長と水質汚染のジレンマ",
+      "url": "https://www.youtube.com/watch?v=YMPrInBHF10",
+      "date": "2026-12-19T23:00:26+00:00",
+      "image": "https://i2.ytimg.com/vi/YMPrInBHF10/hqdefault.jpg",
+      "author": "TBS CROSS DIG with Bloomberg",
+      "subtitle": "",
+      "body": [
+        "https://youtube.com/@tbs_bloomberg",
+        "👆チャンネル登録・高評価をよろしくお願いします",
+        "約6億人が頼りにするガンジス川は長年、深刻な水質汚染が課題となっていました。インドのモディ政権は約45憶ドルを投じ、浄化に努めてきましたが、その効果は？",
+        "（ブルームバーグ 2026年11月4日 配信）",
+        "▼TBS CROSS DIG with Bloomberg",
+        "https://newsdig.tbs.co.jp/list/withbloomberg",
+        "▼公式Xアカウント",
+        "https://x.com/tbs_bloomberg",
+        "#tbs #crossdig #india"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "YMPrInBHF10"
+    },
     {
       "id": "b5721fb6c782",
       "source": "gaia",
