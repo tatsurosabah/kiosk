@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:59:13.530756+00:00",
+  "updated": "2026-12-21T10:14:34.722145+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,42 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "2140f20a4cec",
+      "source": "cambria",
+      "title": "低迷期の会社で新規事業を立ち上げたトップが語る！多様な分野で社会課題と向き合う化学企業のこれからとは？～東亞合成 髙村美己志会長～【カンブリア宮殿／未公開インタビュー】",
+      "url": "https://www.youtube.com/watch?v=q67FMy4Dg0A",
+      "date": "2026-12-21T04:09:13+00:00",
+      "image": "https://i2.ytimg.com/vi/q67FMy4Dg0A/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼インタビューのフルバージョン(24分)は「テレ東BIZ」で配信中！（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354570?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261217_yt_q67FMy4Dg0A",
+        "▼2026年12月17日OA『“アロンアルフア”だけじゃない 総合化学メーカーの戦略』【カンブリア宮殿】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354221?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261217_yt_q67FMy4Dg0A",
+        "2026年12月17日放送の『“アロンアルフア”だけじゃない 総合化学メーカーの戦略』で伝えきれなかった、東亞合成 髙村美己志会長のインタビューをテレ東BIZで限定配信します。「会社にとっての“アロンアルフア”とは」「会社低迷期に感じた危機感」「これからの事業投資への展望」などを聞きました。",
+        "#東亞合成　#アロンアルフア　#家庭用瞬間接着剤　#ギネス世界記録　#リチウムイオン電池　#豪雨対策　#医療　#製薬　#介護　#カンブリア宮殿　#テレ東BIZ　#番組未公開"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "q67FMy4Dg0A"
+    },
+    {
+      "id": "6eef22ac5068",
+      "source": "kazobara",
+      "title": "Anthropicの「AI研究ブロック」はなぜ大炎上したのか？――良質な解説動画と「もう一つの視点」",
+      "url": "https://note.com/kazobara/n/nd56bd18e71c0",
+      "date": "2026-12-21T02:39:31+00:00",
+      "image": "",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "最近、AI業界で大きな議論を呼んでいるAnthropicの発表をご存知でしょうか？",
+        "次期Claude Opusから「LLMの事前学習に関する研究」をブロックする、しかも社内の研究用モデルにはその制限をかけない――。この発表は1,500万回以上閲覧され、賛否が真っ二つに割れる大炎上となりました。"
+      ],
+      "truncated": true
+    },
     {
       "id": "255aefc4fa69",
       "source": "gaia",
@@ -6755,18 +6791,6 @@
       "truncated": true
     },
     {
-      "id": "564b838c7ce8",
-      "source": "kazobara",
-      "title": "語らないAI Jevが作るチャンスを読み解くー創発の読み方, 埋め込まれた設計図ー実践プロンプト付",
-      "url": "https://note.com/kazobara/n/ne8ff210a5030",
-      "date": "2026-09-25T01:43:48+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/317287522/rectangle_large_type_2_5f741625d0e2b885a02df90a60ab8dae.png?width=800",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "続きをみる",
-      "body": [],
-      "truncated": true
-    },
-    {
       "id": "fe175becee81",
       "source": "cambria",
       "title": "カンブリア宮殿【業績拡大させた改革とは？　「花王」ヒット連発の舞台裏】予告",
@@ -9443,32 +9467,6 @@
       "truncated": true
     },
     {
-      "id": "5b197a7acc65",
-      "source": "cambria",
-      "title": "カンブリア宮殿【放送1000回記念SP　脚本家 三谷幸喜の仕事術】予告",
-      "url": "https://www.youtube.com/watch?v=6nm9cdzqqOo",
-      "date": "2026-08-20T14:54:11+00:00",
-      "image": "https://i3.ytimg.com/vi/6nm9cdzqqOo/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "【8月27日(木)夜11時6分放送】",
-        "日本エンターテインメント界の第一線を走り続ける三谷幸喜。三谷ならではの発想法とは…。ビジネスパーソンが直ぐに使える“三谷幸喜流”の仕事術に迫る。",
-        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
-        "【ゲスト】脚本家　三谷幸喜",
-        "【ＭＣ】金原ひとみ　ヒャダイン",
-        "「カンブリア宮殿」最新回や過去の放送、TV番組未公開が見放題！",
-        "■テレ東BIZ",
-        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
-        "■番組HP",
-        "https://www.tv-tokyo.co.jp/cambria/",
-        "#カンブリア宮殿 #金原ひとみ #ヒャダイン #三谷幸喜"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "6nm9cdzqqOo"
-    },
-    {
       "id": "0b57cf770603",
       "source": "ochiai",
       "title": "「どうしたら早く俳優辞めれるか」「生霊に掴まれてるような…」山田孝之が苦悩告白「なんでNetflixやるの？」全裸監督、闇金ウシジマくん、勇者ヨシヒコの裏側、役作り、オーディションへの思い【落合陽一】",
@@ -11698,13 +11696,13 @@
       "author": "日本経済新聞",
       "subtitle": "",
       "body": [
+        "#本屋 #書店 #日本経済新聞 #働き方",
         "本屋を新たに開く人が増えていることを知っていますか。正式な統計はないものの、そのペースは「3日に1店」ともいわれるほど。過疎の町に店を構えたり、思いがけない異業種からの参入だったりと、これまでの本屋の常識とは一線を画す動きが相次いでいます。",
         "本離れやネット通販などにより、減り続ける一方と思われがちな本屋に、いったい何が起きているのか。新たに本屋を始めた人たちの挑戦から読み解いていきます。",
         "【記事はこちら】",
         "https://www.nikkei.com/article/DGXZQOFH128W90S5A211C2000000/",
         "【日経電子版映像ページ】 http://www.nikkei.com/video/",
-        "※日本経済新聞社の動画について改ざんや、許可なく商用・営利 目的で利用することを禁じます。",
-        "#本屋 #bookstore #日本経済新聞　#働き方 #経済ニュース"
+        "※日本経済新聞社の動画について改ざんや、許可なく商用・営利 目的で利用することを禁じます。"
       ],
       "truncated": false,
       "kind": "video",
