@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:07:59.338414+00:00",
+  "updated": "2026-12-22T16:33:09.341041+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,44 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "4c3240c348e8",
+      "source": "gaia",
+      "title": "「カスハラ対策」企業ができる対策の秘訣を弁護士が伝授！【ガイア もう一つのエピソード】",
+      "url": "https://www.youtube.com/watch?v=2vUo-s_K4yU",
+      "date": "2026-12-22T09:00:34+00:00",
+      "image": "https://i3.ytimg.com/vi/2vUo-s_K4yU/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼「もう一つのエピソード」フルバージョン（7分）は「テレ東BIZ」で配信中（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_353736?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_episode_261204_yt_2vUo-s_K4yU",
+        "※2026年12月4日に配信したコンテンツの一部です。",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_episode_261204_yt_2vUo-s_K4yU",
+        "▼ガイアの夜明け「カスハラ現場、最前線 ～対策義務化でどう変わる～」の本編はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_353313?utm_source=youtube&utm_medium=video&utm_campaign=freegaia_episode_261204_yt_2vUo-s_K4yU",
+        "2026年12月4日放送のガイアの夜明け「カスハラ現場、最前線」では、すべての企業の義務となった従業員を守るカスハラ対策に挑むタクシー会社や、長年カスハラ対策を強化してきた企業の新対策サービスなどを取材。カスハラをなくす闘いを追った。「もう一つのエピソード」では、多くのカスハラ事案を扱う弁護士が、企業ができる対策の秘訣を伝授する。",
+        "#ガイアの夜明け #カスハラ #対策 #カスハラドットコム #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "2vUo-s_K4yU"
+    },
+    {
+      "id": "f9303d4bd9a5",
+      "source": "uno",
+      "title": "『アベンジャーズ／ドゥームズデイ』と「マルチバース」の問題",
+      "url": "https://note.com/wakusei2nduno/n/nd910c9429481",
+      "date": "2026-12-22T05:34:44+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/353710528/rectangle_large_type_2_bc6b3e414a3059605ab445c8f6bd819b.jpeg?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "先週末、『アベンジャーズ／ドゥームズデイ』を観てきた。そして早速宇野維正さん、森直人さんとの座談会も収録して公開した。詳細はこちらの動画を観て欲しいのだけど、例によって収録後に考えたことも含めてこちらにも記しておきたい。"
+      ],
+      "truncated": true
+    },
     {
       "id": "b24db662a217",
       "source": "kazobara",
@@ -8508,21 +8546,6 @@
       "video": "xWUuZ9T6mdM"
     },
     {
-      "id": "abee22a62fb8",
-      "source": "uno",
-      "title": "「知性」と「エネルギー」の等価化のもたらす二つの道：文化系のための『マタギドライヴ』の読み方 #3 第一章（前半）",
-      "url": "https://note.com/wakusei2nduno/n/nc93c7ceb3f21",
-      "date": "2026-09-03T07:14:12+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/309852394/rectangle_large_type_2_df3ca1903ae58ad8fd64f1fa96e86d4a.png?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "落合陽一「入門」にはこの『マタギドライヴ』第1章（の前半）が最適",
-        "『マタギドライヴ』の初読者向け解説シリーズの3回目を始めよう。今日は第一章の前半を読んでいく。この第1章の前半は「議論の前提を確認する」のがミッションだ。つまり2026年の最新の知見から、落合陽一が前二作『魔法の世紀』『デジタルネイチャー』を「総括」する。これは何を意味するかと言うと、実は落合陽一の思想に最初に触れたい、と考えている人はまずこの『マタギドライヴ』を読むべきだということだ。そうすると2026年の現在から、前2作の作者自身のクリアな解説を与えられる。そこから、より詳細な議論に降りていけば（前二作を手に取れば）いいだろう。"
-      ],
-      "truncated": true
-    },
-    {
       "id": "f705cf5e8081",
       "source": "slowtimes",
       "title": "#24 借りるのは知名度だけじゃない。テック企業がフィクションキャラクターを起用する理由",
@@ -8841,32 +8864,6 @@
       "truncated": false,
       "kind": "video",
       "video": "g6jUSBcdcxs"
-    },
-    {
-      "id": "4cf9d08176b4",
-      "source": "gaia",
-      "title": "ガイアの夜明け【いすゞ自動運転の野望～AIトラックが物流を変える～】予告",
-      "url": "https://www.youtube.com/watch?v=Btufiz6cncw",
-      "date": "2026-08-28T13:53:21+00:00",
-      "image": "https://i3.ytimg.com/vi/Btufiz6cncw/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "【9月4日(金)夜10時放送】",
-        "いすゞは、自動運転の実用化へ向けて、どのような戦略で開発を進めているのか。その前に立ちはだかる壁は…物流の未来を変える使命感を背負った開発現場に独占密着した。",
-        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
-        "【案内人】長谷川博己",
-        "【ナレーター】田中哲司",
-        "「ガイアの夜明け」最新回や過去の放送、TV番組未公開が見放題！",
-        "■テレ東BIZ",
-        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
-        "■番組HP",
-        "https://www.tv-tokyo.co.jp/gaia/",
-        "#ガイアの夜明け"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "Btufiz6cncw"
     },
     {
       "id": "7fc57708be6c",
