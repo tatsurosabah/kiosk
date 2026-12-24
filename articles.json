@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:57:57.611778+00:00",
+  "updated": "2026-12-24T19:27:00.305037+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,77 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "8b7d6ed8a064",
+      "source": "cambria",
+      "title": "カンブリア宮殿【森保一×井口資仁　世界で勝つニッポンをつくれ！】予告",
+      "url": "https://www.youtube.com/watch?v=4OCTfTfZpp4",
+      "date": "2026-12-24T14:54:06+00:00",
+      "image": "https://i1.ytimg.com/vi/4OCTfTfZpp4/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "【2027年1月1日(金)夜11時30分放送】",
+        "番組初となる元日SP。サッカー日本代表監督の森保一と野球日本代表監督の井口資仁をゲストに招き、ニッポンが世界で勝つための秘訣を探る。",
+        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
+        "【ゲスト】サッカー日本代表　監督　森保一　野球日本代表　監督　井口資仁",
+        "【ＭＣ】金原ひとみ　ヒャダイン",
+        "「カンブリア宮殿」最新回や過去の放送、TV番組未公開が見放題！",
+        "■テレ東BIZ",
+        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
+        "■番組HP",
+        "https://www.tv-tokyo.co.jp/cambria/",
+        "#カンブリア宮殿 #金原ひとみ #ヒャダイン #森保一 #井口資仁"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "4OCTfTfZpp4"
+    },
+    {
+      "id": "422c306963eb",
+      "source": "ochiai",
+      "title": "【AIに面白さ分かる？】水曜日のカンパネラ・ケンモチヒデフミが語るAI音楽「カオマンガイvs森鴎外」新曲発表？「桃太郎」「エジソン」ケンモチ流組み合わせ術、リアル千手観音DJ、楽しさの価値【落合陽一】",
+      "url": "https://www.youtube.com/watch?v=Y_rW-lEEDt8",
+      "date": "2026-12-24T11:00:30+00:00",
+      "image": "https://i2.ytimg.com/vi/Y_rW-lEEDt8/hqdefault.jpg",
+      "author": "NewsPicks /ニューズピックス",
+      "subtitle": "",
+      "body": [
+        "番組のフル視聴（50分）はこちらから",
+        "https://npx.me/s/Z3JvPiPU",
+        "10日間無料トライアル実施中",
+        "https://s.npx.me/ySXyEJt8",
+        "_____",
+        "「最近、カオマンガイVS森鴎外という曲を作った」",
+        "12月17日、渋谷のクラブで行われたNewsPicksのスペシャルイベント。WEEKLY OCHIAIの対談セッションを彩ったのは、「水曜日のカンパネラ」のケンモチヒデフミ氏だ。異質な要素をぶつけ合う“組み合わせの暴力“を武器に、「桃太郎」「エジソン」など数々のヒット曲を生み出し、偉人や昔話を奇想天外な音楽へと塗り替えてきた。",
+        "AIによって誰もが手軽に曲を作れるようになった今、音楽の形はどう変わっていくのだろうか。",
+        "落合陽一とケンモチヒデフミ氏が「AI時代の新しい音」を鳴らす。",
+        "ゲスト：ケンモチヒデフミ（水曜日のカンパネラ）",
+        "《目次》",
+        "02:30 AI音楽",
+        "07:45 ケンモチヒデフミに言われて印象的だった言葉",
+        "12:26 音楽を続けるモチベーション",
+        "#水曜日のカンパネラ #落合陽一 #AI音楽 #AIうつ #ケンモチヒデフミ #WEEKLYOCHIAI #NewsPicks"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "Y_rW-lEEDt8"
+    },
+    {
+      "id": "5a8a37b12f33",
+      "source": "uno",
+      "title": "よい読者を「つくる」メディアとはどのようなものか",
+      "url": "https://note.com/wakusei2nduno/n/ndf8f88f82796",
+      "date": "2026-12-24T10:54:07+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/354958318/rectangle_large_type_2_669e7415a39dd2c707b6d5d550167759.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "先日、知人のpodcastに出演した。最後にこの仕事をしていて一番嫌なことは何かと尋ねられた。少し考えて僕は答えた。それは「デマを流されること」だと。",
+        "そう、僕がこの仕事をしていて一番、理不尽だと思うのが、僕が言ったこともなければ書いたこともないようなことを捏造されて、それを攻撃されることだ。ちょっと信じられないようなことだけれど、こういうことは意外と多い。"
+      ],
+      "truncated": true
+    },
     {
       "id": "c0e4eee79077",
       "source": "nishiguchi",
@@ -8172,21 +8243,6 @@
       "truncated": true
     },
     {
-      "id": "2817fa0cdd52",
-      "source": "uno",
-      "title": "サブカルチャー（の担う機能）の変化と、「批評の場」について",
-      "url": "https://note.com/wakusei2nduno/n/nf2c3b42fb7d6",
-      "date": "2026-09-08T05:25:18+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/311531277/rectangle_large_type_2_84d94ffb7a5ccbc75b930486fce24927.png?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "昨晩は宇野書店で、宇野維正さんと初めて対談した。「宇野」つながりのダジャレのような企画だったのだけど、個人的にはいろいろ考えさせられる、得るものの多い対談だった。詳細は週内に動画がアップされるので、そちらを観て欲しいのだけど、今日は一晩経って考えたことを整理したい。",
-        "【会場参加あり】〈サブカル〉はなぜ終わったかーー冷笑とwokeのあいだで　宇野維正／宇野常寛こちらのイベントは、後日（数日内）「PLANETS YouTube チャンネル」プレミアムコースにて30日間配信されます。unoshoten18.peatix.com"
-      ],
-      "truncated": true
-    },
-    {
       "id": "9635ff1b13ce",
       "source": "gaia",
       "title": "いすゞ自動車 “AIトラック”第2世代が本格的に開発開始！予測困難な道を走る…交通ルールと現実 自動運転の実用化に向け様々な壁に挑む開発現場を独占密着！【ガイアの夜明け】",
@@ -9477,30 +9533,6 @@
         "다음 AI 경쟁은 추론 효율이다 - 메모리 병목을 푸는 두 가지 해법"
       ],
       "truncated": true
-    },
-    {
-      "id": "b23b7a2e8d7b",
-      "source": "cambria",
-      "title": "油も水も使わない！味の素「冷凍ギョーザ」累計20億袋のヒットの秘密【カンブリア宮殿】",
-      "url": "https://www.youtube.com/watch?v=f2A1Z7j0cpQ",
-      "date": "2026-08-21T11:00:28+00:00",
-      "image": "https://i3.ytimg.com/vi/f2A1Z7j0cpQ/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "▼番組のフル視聴（37分）はこちらから▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_346768?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260820_yt_f2A1Z7j0cpQ",
-        "▼「冷凍ギョーザ」が大ヒットの味の素・・・食品会社と思いきや半導体・最先端医療にまで進出していた！500以上の特許を持つ異色の社長が仕掛ける戦略とは？【カンブリア宮殿/スタジオ完全版】▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_347005?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260820_yt_f2A1Z7j0cpQ",
-        "▼「テレ東BIZ」会員登録はこちら▼",
-        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260820_yt_f2A1Z7j0cpQ",
-        "油と水を使わずに焼ける「冷凍ギョーザ」が大ヒットの味の素。他にも、「ほんだし」「クックドゥ」「コンソメ」「クノール」「ブレンディ」など、食卓に欠かせない数々の人気商品を販売する大手食品メーカーだ。2026年3月期の売上高は1兆5837億円と過去最高を更新した。",
-        "実は味の素、今や食品事業にとどまらず、半導体関連や遺伝子治療にまでビジネスを広げ、世界市場を攻略している。知らないうちに大進化を遂げていた、味の素の実像と強さの秘密に迫る！",
-        "#味の素 #冷凍ギョーザ #餃子 #クックドゥ #麻婆豆腐 #ブラジル #金原ひとみ #ヒャダイン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "f2A1Z7j0cpQ"
     },
     {
       "id": "95086bdbad2c",
