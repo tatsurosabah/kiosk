@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:00:24.696584+00:00",
+  "updated": "2026-12-25T19:14:36.598661+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,61 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "5a2f2662f0be",
+      "source": "gaia",
+      "title": "ガイアの夜明け【“日本一の宿”再建の苦闘～密着3年 加賀屋と和倉温泉～】予告",
+      "url": "https://www.youtube.com/watch?v=uuO-nsOwKg0",
+      "date": "2026-12-25T13:53:07+00:00",
+      "image": "https://i2.ytimg.com/vi/uuO-nsOwKg0/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "【2027年1月8日(金)夜10時放送】",
+        "2024年1月1日、最大震度7の揺れが能登半島を襲った。北陸を代表する名湯・和倉温泉も震度6強の揺れに見舞われた。「日本一の宿」和倉温泉は、再び立ち上がれるのか――。",
+        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
+        "【案内人】長谷川博己",
+        "【ナレーター】田中哲司",
+        "「ガイアの夜明け」最新回や過去の放送、TV番組未公開が見放題！",
+        "■テレ東BIZ",
+        "https://txbiz.tv-tokyo.co.jp/gaia?utm_source=youtube&utm_medium=video&utm_campaign=gaia",
+        "■番組HP",
+        "https://www.tv-tokyo.co.jp/gaia/",
+        "#ガイアの夜明け"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "uuO-nsOwKg0"
+    },
+    {
+      "id": "a9dac2e0f1c2",
+      "source": "cambria",
+      "title": "スマホ時代に「ほぼ日手帳」が100万部突破！なぜ紙の手帳が愛されるのか？【カンブリア宮殿】",
+      "url": "https://www.youtube.com/watch?v=MWHilPLWcyQ",
+      "date": "2026-12-25T11:00:01+00:00",
+      "image": "https://i2.ytimg.com/vi/MWHilPLWcyQ/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "▼番組のフル視聴（37分）はこちらから（27年1月8日まで初回登録14日間無料！）▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354719?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261224_yt_MWHilPLWcyQ",
+        "▼ほぼ日手帳はなぜ世界で売れるのか？100万部突破の裏側と自由な働き方とは？未放送のスタジオトークをイッキ見！【カンブリア宮殿／スタジオ完全版】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354965?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261224_yt_MWHilPLWcyQ",
+        "▼伝説のコピーライター糸井重里！驚きの経営術と手帳の誕生秘話～ほぼ日 糸井重里会長～【カンブリア宮殿／未公開インタビュー】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354966?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261224_yt_MWHilPLWcyQ",
+        "▼アルバイトから社長へ！世界を熱狂させる手帳作りの裏側～ほぼ日 小泉絢子社長～【カンブリア宮殿／未公開インタビュー】▼",
+        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_354967?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261224_yt_MWHilPLWcyQ",
+        "▼「テレ東BIZ」会員登録はこちら▼",
+        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_261224_yt_MWHilPLWcyQ",
+        "手帳の買い替えシーズン！デジタル全盛の時代に、世界中で熱狂的なファンを増やし続けているニッポンの手帳がある。2001年に誕生した「ほぼ日手帳」だ。1日1ページという自由度の高いレイアウトや、こだわり抜いた書き心地が圧倒的な支持を集め、わずか1万2000部から始まった発行部数は、今年ついに100万部を突破！さらに驚くべきは、売上のなんと6割を海外が占めていることだ。",
+        "なぜスマホひとつでスケジュール管理ができる時代に、紙の手帳が愛されるのか？快進撃を率いるのは、コピーライターとして一世を風靡した糸井重里会長と、学生時代のアルバイトからトップへと駆け上がった小泉絢子社長。",
+        "世界中のファンを熱狂させる｢ほぼ日｣ならではの、常識破りの戦略を徹底解剖する！",
+        "#ほぼ日手帳 #手帳 #予定表 #カレンダー #1日1ページ #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "MWHilPLWcyQ"
+    },
     {
       "id": "4c0545a1a890",
       "source": "cambria",
@@ -8989,55 +9044,6 @@
       "truncated": false,
       "kind": "video",
       "video": "xIG60N3UaVQ"
-    },
-    {
-      "id": "7e48b800cd01",
-      "source": "gaia",
-      "title": "前澤友作さんのプライベートゴルフ場に潜入！東京ドーム約30個分のコースを独り占め　プレー中に50の質問攻め【ガイアBeyond The Story 再アップ】",
-      "url": "https://www.youtube.com/watch?v=g6jUSBcdcxs",
-      "date": "2026-08-29T01:00:30+00:00",
-      "image": "https://i4.ytimg.com/vi/g6jUSBcdcxs/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "※2026年3月に公開した動画を、あらためてお届けしています。",
-        "テレ東BIZでは”前澤さん配信オリジナルコンテンツ”も配信中！⇒https://txbiz.tv-tokyo.co.jp/gaia/vod/post_337702?utm_source=youtube&utm_medium=video&utm_campaign=Reupload-260829_freegaia_260328cut_yt_g6jUSBcdcxs",
-        "▼最新 関連エピソード",
-        "「続・株主になる選択肢～あの投資信託の舞台裏～」",
-        "https://txbiz.tv-tokyo.co.jp/gaia/vod/post_347232?utm_source=youtube&utm_medium=video&utm_campaign=Reupload-260829_freegaia_260328cut_yt_g6jUSBcdcxs",
-        "ガイアの夜明けの特別版「Beyond The Story」",
-        "前澤友作さん(50歳)が所有する巨大ゴルフ場で、プライベートゴルフの様子をテレビ初公開。「ベストスコア69」というプロ並みの腕前を見せてもらいながら、プレーの合間には忖度無しの”50の質問”を投げかけ、前澤さんの素顔と本音を引き出します。",
-        "「国民総株主」という理念を掲げる「カブアンド」のサービスについてや、事業や経営に対する考え方、50歳になって変わったこと、お金持ちになって変わってしまったこと、SNSが炎上した時の思い、ZOZOをやめた本当の理由、一緒に仕事をする仲間への思いなど、プライベートならではの質問で、前澤友作さん独自の思考法や、人物像を浮き彫りにします。収録では愛犬の利休も大活躍。",
-        "#ガイアの夜明け #前澤友作 #カブアンド #ZOZO #資本主義 #ゴルフ #テレビ東京 #テレ東BIZ"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "g6jUSBcdcxs"
-    },
-    {
-      "id": "7fc57708be6c",
-      "source": "cambria",
-      "title": "三谷幸喜が本音告白！監督や演出は本業じゃない？脚本家としての原点と葛藤【カンブリア宮殿】",
-      "url": "https://www.youtube.com/watch?v=3ra8DU6GQrU",
-      "date": "2026-08-28T11:00:04+00:00",
-      "image": "https://i4.ytimg.com/vi/3ra8DU6GQrU/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "▼番組のフル視聴（42分）はこちらから▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_347231?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260827_yt_3ra8DU6GQrU",
-        "▼ビジネスパーソンにも役立つ！？ヒットメーカーの仕事術！未放送のスタジオトークをイッキ見！【カンブリア宮殿／スタジオ完全版】▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_347458?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260827_yt_3ra8DU6GQrU",
-        "▼大泉洋・小池栄子・野田秀樹が語る！三谷幸喜の素顔とは？現場での秘話も・・・【カンブリア宮殿／未公開インタビュー】▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_347461?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260827_yt_3ra8DU6GQrU",
-        "▼「テレ東BIZ」会員登録はこちら▼",
-        "https://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260827_yt_3ra8DU6GQrU",
-        "舞台、テレビドラマ、映画、さらに歌舞伎や文楽まで…。常に新しい表現に挑み、日本エンターテインメント界の第一線を走り続ける三谷幸喜。数々のヒット作を生み出してきた“創作人”は、今なお新たな挑戦を続けている。この夏の創作現場、そして三谷をよく知る仕事仲間たちの証言から見えてくる、その知られざる素顔と独自の仕事ぶり。数々のヒット作を生み出すアイデアはどこから生まれるのか？俳優の個性をどう作品へと生かすのか？そして、あえて“制約”を創作の力に変える、三谷ならではの発想法とは…。ビジネスパーソンにも役立つ“三谷幸喜流”の創作術に迫る。",
-        "#三谷幸喜 #舞台 #脚本家 #金原ひとみ #ヒャダイン #カンブリア宮殿 #テレビ東京 #テレ東BIZ"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "3ra8DU6GQrU"
     },
     {
       "id": "13af14a26771",
