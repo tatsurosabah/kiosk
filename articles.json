@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:27:00.305037+00:00",
+  "updated": "2026-12-25T02:23:55.735027+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,21 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "a481ee943567",
+      "source": "kazobara",
+      "title": "おいしい場所にいるためにはー未来の読み方な話し-545号-",
+      "url": "https://note.com/kazobara/n/nc900a0e421ff",
+      "date": "2026-12-24T22:00:00+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/352990136/rectangle_large_type_2_334932e0fba6b99a17d7d78c079b378c.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "（2021年01月21日の動画を記事化しました）",
+        "──────"
+      ],
+      "truncated": true
+    },
     {
       "id": "8b7d6ed8a064",
       "source": "cambria",
@@ -6789,21 +6804,6 @@
         "ここまで読んでいただきありがとうございます。Substackのコメント機能の他、X、note等で #slowtimes と共にご意見やご感想をいただけると嬉しいです。",
         "それではまた木曜日にお会いしましょう。",
         "Current Things"
-      ],
-      "truncated": true
-    },
-    {
-      "id": "45377092cee7",
-      "source": "kazobara",
-      "title": "リモートワークで成果が出るチームとは?─「ザッソウ」と、クリエイティブな組織になる7つのステップ-520号-",
-      "url": "https://note.com/kazobara/n/n512d71685b01",
-      "date": "2026-09-27T22:00:00+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/318158169/rectangle_large_type_2_aabff44852141a5f32416b1209fef143.png?width=800",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "（2021年9月24日解説動画を記事化しました）",
-        "あっという間に9月も終わりで、もうすぐ10月。学びの秋ですね。というわけで、来月のゲストの発表です！10月のゲストは、株式会社ソニックガーデンの倉貫義人さんです。"
       ],
       "truncated": true
     },
