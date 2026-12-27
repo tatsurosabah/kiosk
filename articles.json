@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:57:21.720655+00:00",
+  "updated": "2026-12-27T01:17:16.590630+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,30 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "5fc88ef4a936",
+      "source": "crossdig",
+      "title": "【政府が詐欺ビジネス 国民と戦うため】世界最高級のルビーも武装勢力の標的に／子ども2人を連れ国外脱出…しわ寄せは市民に／世界が報じない“複雑すぎる背景“",
+      "url": "https://www.youtube.com/watch?v=k5E1aBQ-N0g",
+      "date": "2026-12-26T23:00:36+00:00",
+      "image": "https://i4.ytimg.com/vi/k5E1aBQ-N0g/hqdefault.jpg",
+      "author": "TBS CROSS DIG with Bloomberg",
+      "subtitle": "",
+      "body": [
+        "https://youtube.com/@tbs_bloomberg",
+        "👆チャンネル登録・高評価をよろしくお願いします",
+        "今でもミャンマーで続く内戦。ブルームバーグは現地に入り、戦争の資金源となっている「ダークマネー」の行方を追跡取材しました。",
+        "（ブルームバーグ 2026年8月19日 配信）",
+        "▼TBS CROSS DIG with Bloomberg",
+        "https://newsdig.tbs.co.jp/list/withbloomberg",
+        "▼公式Xアカウント",
+        "https://x.com/tbs_bloomberg",
+        "#tbs #crossdig #myanmar"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "k5E1aBQ-N0g"
+    },
     {
       "id": "a667b5df803d",
       "source": "gaia",
