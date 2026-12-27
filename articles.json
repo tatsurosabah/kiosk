@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:17:16.590630+00:00",
+  "updated": "2026-12-27T09:56:52.490717+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,26 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "76402b1ce588",
+      "source": "rikei",
+      "title": "【木野内栄治が大予測】NVIDIAの次は何が来る？2027年の相場を動かす分野は…フィジカルAI・量子コンピュータ・防衛技術・衛星通信　注目の日本企業をピックアップ【後編／橋本幸治の理系通信】",
+      "url": "https://www.youtube.com/watch?v=YX60nHvEIcw",
+      "date": "2026-12-27T07:00:27+00:00",
+      "image": "https://i2.ytimg.com/vi/YX60nHvEIcw/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "フル視聴はコチラ▶https://txbiz.tv-tokyo.co.jp/rikei/vod/post_354857?utm_source=youtube&utm_medium=video&utm_campaign=rikei_261227_yt_YX60nHvEIcw",
+        "2027年、次の技術革命で日本企業に勝機はあるのか？",
+        "大和証券チーフテクニカルアナリストの木野内栄治さんとNIKKEI Tech Foresightの久米秀尚編集長が技術と株価の両面から注目分野を大予測します！",
+        "後編では、人型ロボットやフィジカルAIの実用化と日本企業の競争力、AIと融合する量子コンピュータの可能性を解説。さらに、ドローンをはじめとする防衛技術、SpaceX一強に変化の兆しが見える衛星通信・宇宙産業まで、2027年の成長市場を展望します。技術革新が生み出す新たなビジネスチャンスと、株式市場で注目すべき企業とは？",
+        "#AI半導体　#NVIDIA　#エヌビディア　#フアン　#フィジカルAI　#人型ロボット　#量子コンピュータ　#スパコン　#防衛　#ドローン　#テラドローン　#全固体電池　#トヨタ　#宇宙産業　#SpaceX　#ロケット　#人工衛星　#衛星通信　#富士通　#浜松ホトニクス　#木野内栄治　#大和証券　#久米秀尚　#日経テックフォーサイト"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "YX60nHvEIcw"
+    },
     {
       "id": "5fc88ef4a936",
       "source": "crossdig",
