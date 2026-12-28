@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:23:52.390002+00:00",
+  "updated": "2026-12-28T01:58:50.223636+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,30 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "711a9349fb5c",
+      "source": "crossdig",
+      "title": "【最終的に4D世界の創造も】ChatGPT･Claudeの次「世界モデル」／AIにも“生きる世界”を／「歴史は善意の方向へ」希望を託すのは人類／フェイフェイ・リが描くAIの未来",
+      "url": "https://www.youtube.com/watch?v=7W3NZf-qTZM",
+      "date": "2026-12-27T23:00:37+00:00",
+      "image": "https://i4.ytimg.com/vi/7W3NZf-qTZM/hqdefault.jpg",
+      "author": "TBS CROSS DIG with Bloomberg",
+      "subtitle": "",
+      "body": [
+        "https://youtube.com/@tbs_bloomberg",
+        "👆チャンネル登録・高評価をよろしくお願いします",
+        "「AIのゴッドマザー」として知られるWorld Labs共同創業者のフェイフェイ・リ氏。彼女が描くチャットボットの先にある未来とは？",
+        "（ブルームバーグ 2026年8月15日 配信）",
+        "▼TBS CROSS DIG with Bloomberg",
+        "https://newsdig.tbs.co.jp/list/withbloomberg",
+        "▼公式Xアカウント",
+        "https://x.com/tbs_bloomberg",
+        "#tbs #crossdig #ai"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "7W3NZf-qTZM"
+    },
     {
       "id": "0eae2c39cb10",
       "source": "cambria",
