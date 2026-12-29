@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:15:35.111958+00:00",
+  "updated": "2026-12-29T10:36:56.712218+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,37 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "c8b9f8babbdc",
+      "source": "uno",
+      "title": "ポストリベラル下の「成熟」問題を考える",
+      "url": "https://note.com/wakusei2nduno/n/neefefa54885c",
+      "date": "2026-12-29T03:37:26+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/357676849/rectangle_large_type_2_a540635dc3db601be50c8f90d06866bd.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "週末に福嶋亮大さんと話して、いろいろ考えていた（動画は年始に公開予定）。議題の一つが江藤淳のことだった。福嶋さん曰く、ある時期までの、たとえば『成熟と喪失』の頃の江藤淳とは、根拠を喪失しても生きていく方法を考えていたのだという。",
+        "成熟と喪失 “母”の崩壊 (講談社文芸文庫)www.amazon.co.jp 1,760円(2026年12月29日 12:28時点詳しくはこちら) Amazon.co.jpで購入する"
+      ],
+      "truncated": true
+    },
+    {
+      "id": "20aaa4c5dcc2",
+      "source": "kazobara",
+      "title": "年末年始、情報の海外旅行をしよう。英語不要：AIリアルタイム翻訳時代のメディア・ポートフォリオ",
+      "url": "https://note.com/kazobara/n/n02341adfb746",
+      "date": "2026-12-29T03:00:44+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/357655913/rectangle_large_type_2_aeb3539b62da8826a2ba6d86232d1f6c.png?width=800",
+      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
+      "subtitle": "",
+      "body": [
+        "年末年始、ちょっと違う海外旅行をおすすめしたいです。（英語は不要、日本語でOKです）",
+        "飛行機に乗らなくても、いつものXとYouTubeを開くだけ。",
+        "今年は、そこから世界に出かけてみませんか？"
+      ],
+      "truncated": true
+    },
     {
       "id": "f0fcd79c8a10",
       "source": "crossdig",
@@ -6929,20 +6960,6 @@
       "truncated": true
     },
     {
-      "id": "b8e0ed00b026",
-      "source": "kazobara",
-      "title": "【学びの秋】自分の成長 ステージで使い分けてる？ 二人の達人フォーマットから応用できること",
-      "url": "https://note.com/kazobara/n/n7aa033105f9d",
-      "date": "2026-10-04T02:25:31+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/320587788/rectangle_large_type_2_73a20aaaaca5192bec4e133ac68c4dc5.png?width=800",
-      "author": "尾原 和啓 (アフターデジタル/プロセスエコノミーなど著述：おばら かずひろ）",
-      "subtitle": "",
-      "body": [
-        "まず、この図を見てほしい。仲山進也さんが『組織にいながら、自由に働く。』で示した「加減乗除の法則」である。"
-      ],
-      "truncated": true
-    },
-    {
       "id": "d6cc542d860d",
       "source": "crossdig",
       "title": "【リボ払い年利400％も】「スマホですぐ借金」フィンテックの弊害／分割払いは当たり前／スポーツ賭博が追い打ち／企業の借金は計7兆円／国の利払いはGDP8％超／そんなブラジルより多い日本の政府債務",
@@ -8576,20 +8593,6 @@
       "truncated": false,
       "kind": "video",
       "video": "o3NRfSRJ-wI"
-    },
-    {
-      "id": "87a5dca24be3",
-      "source": "uno",
-      "title": "これからの「集合住宅」のクリティカル・ポイント",
-      "url": "https://note.com/wakusei2nduno/n/n698aa5824738",
-      "date": "2026-09-11T09:29:46+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/312610706/rectangle_large_type_2_57f11e1cd35a38ee04b3300ac1628638.png?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "この度、建築コンペの審査員をすることになった。"
-      ],
-      "truncated": true
     },
     {
       "id": "b1be90c35c7b",
