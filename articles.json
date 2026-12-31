@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:18:46.903597+00:00",
+  "updated": "2026-12-31T10:23:54.621245+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,27 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "673beb872030",
+      "source": "rikei",
+      "title": "AIはどこまで人間を超えるのか？シンギュラリティの現在地とAIがAIをつくる時代【今井翔太×田中悠斗×市川佑馬｜橋本幸治の理系通信・2027年AI大予測①】",
+      "url": "https://www.youtube.com/watch?v=9gnsH1OKk7I",
+      "date": "2026-12-31T07:00:00+00:00",
+      "image": "https://i2.ytimg.com/vi/9gnsH1OKk7I/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "フル視聴はコチラ▶https://txbiz.tv-tokyo.co.jp/rikei/vod/post_354858?utm_source=youtube&utm_medium=video&utm_campaign=rikei_261231_yt_9gnsH1OKk7I",
+        "AIが人間の知能を超える「シンギュラリティ（技術的特異点）」。その時は、すでに訪れ始めているのかもしれません。",
+        "AIがAIを開発し、自らの進化を加速させる時代へ。生成AIの登場からわずか数年で、人工知能は私たちの想像を超えるスピードで進化しています。2027年、AIはどこまで賢くなり、世界をどう変えるのでしょうか。",
+        "ChatGPTを手掛けるOpenAIやClaudeを開発するアンソロピックは、巨額の開発投資をどう利益につなげるのか。汎用AIと特化型AI、オープンモデルとクローズドモデルの競争の行方は？そして、アメリカが先行するAI開発競争で、日本に勝機はあるのでしょうか。富士通が開発した、AIの処理効率を飛躍的に高める新技術「PHOTON（フォトン）」にも迫ります。",
+        "「橋本幸治の理系通信」年末年始スペシャル。東京大学・松尾研究室出身のAI研究者・今井翔太さん、元自衛隊幹部でホワイトハッカーの田中悠斗さん、国産AIの開発を手掛ける富士通の市川佑馬さん。異なる立場からAIの最前線に向き合う3人の専門家と、テレビ東京の橋本幸治が2027年のAIの未来を徹底討論します。",
+        "#AI　#シンギュラリティ　#今井翔太　#生成AI　#人工知能　#ChatGPT　#OpenAI　#Claude　#Anthropic　#AIエージェント　#AGI　#大規模言語モデル　#AI開発　#AIビジネス　#国産AI　#富士通　#PHOTON　#松尾研究室　#今井翔太　#田中悠斗　#市川佑馬　#橋本幸治　#2027年大予測　#理系通信　#テレ東BIZ　#テレビ東京"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "9gnsH1OKk7I"
+    },
     {
       "id": "49433c9bae24",
       "source": "uno",
