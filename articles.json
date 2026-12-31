@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:06:57.120352+00:00",
+  "updated": "2026-12-31T02:18:46.903597+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,47 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "49433c9bae24",
+      "source": "uno",
+      "title": "「自立」はいかに可能か（第四の主体のためのノート #11）",
+      "url": "https://note.com/wakusei2nduno/n/n7f03fed26802",
+      "date": "2026-12-31T00:41:28+00:00",
+      "image": "https://assets.st-note.com/production/uploads/images/357745267/rectangle_large_type_2_117b2e3835d17ca5f997b9fe7f419979.png?width=800",
+      "author": "宇野常寛",
+      "subtitle": "",
+      "body": [
+        "※このnoteでは5ヶ月遅れで「すばる」（集英社）誌連載の『第四の主体のためのノート』を転載していきます。『庭の話』の直接的な続編になる連載で、次の主著にするつもりで取り組んでいます。『庭の話』を読み、興味をもっていただけた人は、ぜひこちらもチェックしてください。よろしくお願いします。"
+      ],
+      "truncated": true
+    },
+    {
+      "id": "1cfb7bf78c42",
+      "source": "crossdig",
+      "title": "【女性初の市長 → 終身刑】特殊詐欺の拠点で人身売買／フィリピン人と言いつつ実は中国籍／国家安全部のスパイ疑惑も／“黒幕”は別にいる？／アリス・グオ事件の真相",
+      "url": "https://www.youtube.com/watch?v=5xULU580E_g",
+      "date": "2026-12-30T23:00:21+00:00",
+      "image": "https://i2.ytimg.com/vi/5xULU580E_g/hqdefault.jpg",
+      "author": "TBS CROSS DIG with Bloomberg",
+      "subtitle": "",
+      "body": [
+        "https://youtube.com/@tbs_bloomberg",
+        "👆チャンネル登録・高評価をよろしくお願いします",
+        "フィリピン・バンバン市で初の女性市長となったアリス・グオ。地元民から人気の彼女でしたが、特殊詐欺の拠点での人身売買に関与していた疑惑が…。さらに中国のスパイではないかとの指摘も。彼女は一体何者なのか？",
+        "（ブルームバーグ 2025年11月25日 配信）",
+        "※アリス・グオ事件に関する記事は以下も御覧ください。",
+        "A Corruption Scandal Is Engulfing the Philippines",
+        "https://www.bloomberg.com/opinion/articles/2025-11-27/will-a-graft-scandal-bring-down-another-marcos",
+        "▼TBS CROSS DIG with Bloomberg",
+        "https://newsdig.tbs.co.jp/list/withbloomberg",
+        "▼公式Xアカウント",
+        "https://x.com/tbs_bloomberg",
+        "#tbs #crossdig"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "5xULU580E_g"
+    },
     {
       "id": "a8c414b71983",
       "source": "gaia",
@@ -8361,22 +8402,6 @@
         "またいよいよ本の発売が明日に迫っている！残念ながら出張中ですぐには店頭で見ることができないのだが、#未来検索 と共にみなさんの感想を聞けることを楽しみにしている。みなさんの未来を読む一助となれば幸いだ。",
         "またこちら (Amazon) から予約いただくことも可能になっている。いよいよ今週金曜日から販売が開始する”未来検索” をよろしくお願いします！(上記リンクはAmazon アソシエイトに紐づいたリンクになっています)",
         "皆さんの周りの方に今回のポストをシェアしていただけると嬉しいです！"
-      ],
-      "truncated": true
-    },
-    {
-      "id": "40cca4d28eaa",
-      "source": "uno",
-      "title": "中都市の再設計と木村屋のアンパン",
-      "url": "https://note.com/wakusei2nduno/n/n071164899e20",
-      "date": "2026-09-16T09:49:09+00:00",
-      "image": "https://assets.st-note.com/production/uploads/images/314329474/rectangle_large_type_2_c1215c3f8572bff43acaa9c080373713.png?width=800",
-      "author": "宇野常寛",
-      "subtitle": "",
-      "body": [
-        "今日は、僕が主宰する研究会の打ち合わせがあったのだけれど、そこで考えたことを簡単に記しておきたい。",
-        "僕は震災以降、地方創生や都市開発に関する取材や、いわゆる「識者」枠で意見を述べる仕事が増えていったのだけれど、そこで痛感したのは、あんまり「いい話」で誤魔化さないほうがいいな、ということだ。",
-        "前提として、それぞれの場所で、それぞれの困難を引き受けながら汗を流している人たちがたくさんいて、僕は彼ら彼女らから膨大なことを学んだ。その成果が『庭の話』だったりもするのだが、同じくらい、うまくいかなかった例もたくさん見てきた。しかも、その多くは、誰かが「悪い」わけではなく、むしろみんなが善意で一生懸命やったのだけど、結果的にうまくいかなかった例なのだ。"
       ],
       "truncated": true
     },
