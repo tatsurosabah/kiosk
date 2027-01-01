@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:48:59.036805+00:00",
+  "updated": "2027-01-01T20:43:25.203724+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,32 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "8eef56500a76",
+      "source": "cambria",
+      "title": "カンブリア宮殿【NYやロンドンにも進出！　岡山から世界へ羽ばたく】予告",
+      "url": "https://www.youtube.com/watch?v=ymz8fZHCz68",
+      "date": "2027-01-01T15:29:34+00:00",
+      "image": "https://i2.ytimg.com/vi/ymz8fZHCz68/hqdefault.jpg",
+      "author": "テレ東BIZ ダイジェスト",
+      "subtitle": "",
+      "body": [
+        "【2027年1月7日(木)夜11時6分放送】",
+        "和菓子店の倒産が過去最多ペースとなるなど、業界に逆風が吹いている。独自戦略で成長を続けているのが、岡山発祥の菓子メーカー「源吉兆庵」兄弟ならではの熱き挑戦に迫る",
+        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
+        "【ゲスト】源吉兆庵ホールディングス　社長　岡田憲明　会長　岡田拓士",
+        "【ＭＣ】金原ひとみ　ヒャダイン",
+        "「カンブリア宮殿」最新回や過去の放送、TV番組未公開が見放題！",
+        "■テレ東BIZ",
+        "https://txbiz.tv-tokyo.co.jp/cambria?utm_source=youtube&utm_medium=video&utm_campaign=cambria",
+        "■番組HP",
+        "https://www.tv-tokyo.co.jp/cambria/",
+        "#カンブリア宮殿 #金原ひとみ #ヒャダイン #源吉兆庵"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "ymz8fZHCz68"
+    },
     {
       "id": "cbd761fa6855",
       "source": "rikei",
@@ -8826,27 +8852,6 @@
       "truncated": false,
       "kind": "video",
       "video": "o3NRfSRJ-wI"
-    },
-    {
-      "id": "b1be90c35c7b",
-      "source": "cambria",
-      "title": "デザインとコスパで急成長の住宅設備メーカー 社員4割退職からの逆転劇～ミラタップ 山根太郎社長～【カンブリア宮殿／未公開インタビュー】",
-      "url": "https://www.youtube.com/watch?v=oK1T-uH0YkM",
-      "date": "2026-09-11T08:00:19+00:00",
-      "image": "https://i4.ytimg.com/vi/oK1T-uH0YkM/hqdefault.jpg",
-      "author": "テレ東BIZ ダイジェスト",
-      "subtitle": "",
-      "body": [
-        "▼インタビューのフルバージョン(35分)は「テレ東BIZ」で配信中！▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_348393?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260910_yt_oK1T-uH0YkM",
-        "▼2026年9月10日OA『業界の常識を打ち破る！住宅設備メーカーの逆転劇』【カンブリア宮殿】▼",
-        "https://txbiz.tv-tokyo.co.jp/cambria/vod/post_348122?utm_source=youtube&utm_medium=video&utm_campaign=freecamb_260910_yt_oK1T-uH0YkM",
-        "2026年9月10日放送の「ミラタップ」で伝えきれなかった、ミラタップ・ 山根太郎社長のインタビューをテレ東BIZで限定配信します。「デザイン力を生み出す方法」「ワンプライス制を導入した理由」「病床の父からの電話」など、詳しく聞きました。",
-        "#ミラタップ #建材 #住宅設備 #新築#中古マンション#キッチン#洗面台#浴室#ミラノサローネ#サンワカンパニー#アソリエ#山根太郎#カンブリア宮殿#テレ東BIZ#未公開インタビュー"
-      ],
-      "truncated": false,
-      "kind": "video",
-      "video": "oK1T-uH0YkM"
     },
     {
       "id": "1348be06caa9",
