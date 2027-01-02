@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:43:25.203724+00:00",
+  "updated": "2027-01-02T02:29:34.857557+00:00",
   "sources": [
     {
       "id": "uno",
@@ -113,6 +113,30 @@
   ],
   "generated_by": "fetch.py",
   "articles": [
+    {
+      "id": "bd5c45b31eeb",
+      "source": "crossdig",
+      "title": "【インドはHFT業者の餌食に】4年間の損失は約5.3兆円／クレカでオプション取引も／約800万人がデリバティブに手を出す／米投資会社による市場操作の疑惑も",
+      "url": "https://www.youtube.com/watch?v=d5xlDMK2o8M",
+      "date": "2027-01-01T23:00:09+00:00",
+      "image": "https://i1.ytimg.com/vi/d5xlDMK2o8M/hqdefault.jpg",
+      "author": "TBS CROSS DIG with Bloomberg",
+      "subtitle": "",
+      "body": [
+        "https://youtube.com/@tbs_bloomberg",
+        "👆チャンネル登録・高評価をよろしくお願いします",
+        "10回に9回は損しているというインドの個人投資家。その損失額は4年で5兆円を超えています。背景には「10億分の1秒」単位で超高速取引を行うHFT業者の存在が。",
+        "（ブルームバーグ 2026年9月16日 配信）",
+        "▼TBS CROSS DIG with Bloomberg",
+        "https://newsdig.tbs.co.jp/list/withbloomberg",
+        "▼公式Xアカウント",
+        "https://x.com/tbs_bloomberg",
+        "#tbs #crossdig #india"
+      ],
+      "truncated": false,
+      "kind": "video",
+      "video": "d5xlDMK2o8M"
+    },
     {
       "id": "8eef56500a76",
       "source": "cambria",
